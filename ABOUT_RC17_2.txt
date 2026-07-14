@@ -1,0 +1,4 @@
+RailWorks Studio RC17.2 — Statistics Cards & KPI Panel
+
+Commercial UI polish pass focused on KPI cards and route analysis metrics.
+No business logic changes.

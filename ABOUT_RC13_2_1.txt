@@ -1,0 +1,13 @@
+RailWorks Asset Inspector Pro — RC13.2.1 Safe Restore Engine Hotfix
+
+Base version:
+RC13.2 — Safe Restore Execution Engine
+
+Hotfix scope:
+- Fixed ambiguous MessageBox references in RailWorksStudio.App/MainWindow.xaml.cs.
+- Explicitly routed restore/rollback confirmation dialogs to System.Windows.MessageBox.
+- Preserved RC13.2 restore execution, rollback, dry-run and resolver architecture.
+- No functional regressions or breaking project structure changes were introduced.
+
+Build note:
+This package is intended to replace RC13.2 when Visual Studio reports CS0104 ambiguity for MessageBox.

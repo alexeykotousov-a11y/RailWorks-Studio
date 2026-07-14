@@ -1,0 +1,13 @@
+RailWorks Studio RC33.2 — Stability & Memory Optimization
+
+This stage adds a safe memory and stability readiness layer for release candidate preparation.
+
+Included:
+- StabilityMemoryOptimizationService
+- Memory pressure snapshot
+- UI collection pressure checks
+- Cache pressure checks
+- Long-operation lifecycle checks
+- Cleanup policy readiness checks
+- Markdown stability report export
+- Application version updated to 33.2.0

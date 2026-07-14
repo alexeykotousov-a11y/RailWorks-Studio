@@ -1,0 +1,17 @@
+RailWorks Asset Inspector Pro - RC7.3 One Click Asset Installer
+
+Base version: RC7.2 Asset Package Recognition.
+
+Added:
+- One Click Asset Installer service.
+- Installs only matching missing Blueprint files from a selected package folder or ZIP archive.
+- Skips already existing files by default.
+- Supports Assets-root packages and Provider/Product package layouts.
+- New One Click Installer tab with per-file installation result.
+- Export of install session to JSON or CSV.
+- Installed files counter in the dashboard.
+
+Safety:
+- Existing files are not overwritten.
+- The user must confirm before copying files into Assets.
+- The installer records installed, skipped, missing-in-package, and failed items.

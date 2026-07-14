@@ -1,0 +1,35 @@
+RailWorks Asset Inspector Pro
+RC11.6 — Recovery Report Export & Client Summary
+
+Base version:
+RC11.5 — Recovery Presets & User Profiles
+
+What was added:
+- RC11.6 Client Recovery Report Center.
+- Customer-facing recovery summary.
+- Export artifact registry for support-ready recovery packages.
+- Findings table with severity, area, finding and impact.
+- Recommendations table with priority, owner and expected result.
+- JSON export for full RC11.6 report.
+- TXT export for readable client summary.
+- New toolbar action: Export Client Report.
+- New tab: Client Report RC11.6.
+
+Safety model:
+- No route or asset files are modified by RC11.6.
+- Report generation is based on existing RC10/RC11 recovery data.
+- Blocked and review states are preserved in the client-facing report.
+
+Validation performed in assistant environment:
+- Project structure inspected.
+- XAML parsed successfully.
+- Basic C# brace consistency checked.
+- Full dotnet build was not available in this environment because .NET SDK is not installed here.
+
+Recommended Visual Studio check:
+- Open RailWorksStudio.sln.
+- Build solution.
+- Run application.
+- Click Recovery RC11.6.
+- Open Client Report RC11.6 tab.
+- Export Client Report as JSON and TXT.

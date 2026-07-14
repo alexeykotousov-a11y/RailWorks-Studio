@@ -1,0 +1,18 @@
+RailWorks Asset Inspector Pro
+RC11.7 — Recovery Quality Gate & Final UX Audit
+
+Base version:
+RC11.6.1 — Client Report Export Hotfix
+
+Added:
+- Recovery Quality Gate Audit service
+- Final UX/commercial readiness gate
+- Quality status and score
+- Ready / Review / Blocked gate counters
+- Quality gates table
+- Audit findings table
+- Final action checklist
+- JSON export for RC11.7 quality audit
+
+Purpose:
+RC11.7 verifies whether the RC11 commercial recovery workflow is safe, understandable and ready for release-freeze preparation.

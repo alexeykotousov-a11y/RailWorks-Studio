@@ -1,0 +1,13 @@
+RailWorks Studio RC8.4.1 — Stability Hotfix
+
+Base version:
+RC8.4 — Asset Package Builder
+
+Fixed:
+- Removed nullable warning CS8604 in AssetPackageBuilderService.BuildPackageName usage.
+- AssetPackageBuilderService.Build now accepts nullable route/assets path inputs safely.
+- Added safe route/assets path normalization before route file enumeration and package file generation.
+- Preserved RC8.4 package-builder behavior and UI compatibility.
+
+Goal:
+0 compilation errors / 0 warnings after rebuilding in Visual Studio.

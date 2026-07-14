@@ -1,0 +1,5 @@
+RailWorks Studio RC22.4 — Scenario Content Intelligence
+
+Adds a read-only commercial scenario content intelligence panel:
+complexity, simulator load, train/instruction/traffic signals,
+analysis profile, estimated analysis time, file groups, and findings.

@@ -1,0 +1,15 @@
+RailWorks Asset Inspector Pro
+RC9.1.4 — Safe Cleanup Engine
+
+Added:
+- Safe Cleanup Engine tab in Asset Library RC9.0 area.
+- Protected / Review / Ready for backup move cleanup statuses.
+- Cleanup preview plan based on Asset Usage Analyzer, Unused Candidates and Duplicate Detector.
+- Route-referenced assets are blocked as Protected.
+- High-risk asset classes such as tracks, signals, scenarios and preload/consist files are forced to Review.
+- Cleanup potential size and safety metrics in Commercial Dashboard.
+
+Safety policy:
+- RC9.1.4 does not delete files automatically.
+- Cleanup actions are preview-only.
+- Every non-protected cleanup candidate requires backup-first workflow and manual confirmation in future versions.

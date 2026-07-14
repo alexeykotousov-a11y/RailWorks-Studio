@@ -1,0 +1,56 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "RailWorksStudio.App/39.2.0": {
+        "dependencies": {
+          "RailWorksStudio.Core.Application": "1.0.0",
+          "RailWorksStudio.Core.Domain": "1.0.0"
+        },
+        "runtime": {
+          "RailWorksStudio.App.dll": {}
+        }
+      },
+      "RailWorksStudio.Core.Application/1.0.0": {
+        "dependencies": {
+          "RailWorksStudio.Core.Domain": "1.0.0"
+        },
+        "runtime": {
+          "RailWorksStudio.Core.Application.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "RailWorksStudio.Core.Domain/1.0.0": {
+        "runtime": {
+          "RailWorksStudio.Core.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "RailWorksStudio.App/39.2.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "RailWorksStudio.Core.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "RailWorksStudio.Core.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,7 @@
+RailWorks Studio RC25.3 — Intelligent Resolution Pattern Engine
+
+This release adds an observational pattern engine on top of RC25.2 learning capture.
+It groups learned recovery cases into reusable resolution patterns, calculates reuse score,
+success rate and confidence, and prepares recommended pattern data for future UI stages.
+
+Compatibility: WPF classic, .NET 8, Visual Studio 2022.

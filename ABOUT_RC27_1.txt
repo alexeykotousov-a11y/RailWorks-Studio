@@ -1,0 +1,8 @@
+RailWorks Studio RC27.1
+Commercial Localization Framework & Russian Language Pack
+
+- Default UI culture: ru-RU
+- Russian shell localization enabled
+- User-facing diagnostics localized
+- Release readiness/final-freeze messages localized
+- Version: 27.1.0

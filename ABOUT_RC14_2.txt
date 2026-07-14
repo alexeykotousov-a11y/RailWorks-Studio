@@ -1,0 +1,9 @@
+RailWorksStudio RC14.2 - AI Similar Asset Finder
+
+Added:
+- AssetSimilarityEngine
+- SimilarityScoreCalculator
+- SimilarAssetResult
+
+Purpose:
+Find similar assets and provide additional recovery candidates.

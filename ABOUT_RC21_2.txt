@@ -1,0 +1,34 @@
+RailWorks Studio RC21.2 — Route Structure Analyzer
+
+Base version:
+- RailWorksStudio_RC21_1_Route_Information_Center.zip
+
+Purpose:
+- Continue RC21 Intelligent Route Analysis Platform.
+- Add immediate route structure diagnostics after selecting a Train Simulator route.
+
+Implemented:
+- New WPF-compatible Route Structure Analyzer block inside the main workspace.
+- New Core.Application service: RouteStructureAnalyzerService.
+- Automatic analysis after selecting a concrete route folder.
+- Displays:
+  - structure status;
+  - route structure readiness percent;
+  - scenario count;
+  - scenario file count;
+  - network file count;
+  - scenery tile/file count;
+  - terrain file count;
+  - MixMap file count;
+  - route blueprint count;
+  - compact diagnostic summary.
+
+Compatibility rules:
+- No WinUI/UWP APIs used.
+- No unsupported WPF properties such as LetterSpacing used.
+- Existing route selection and scan/recovery algorithms were not changed.
+- Feature uses safe file enumeration wrappers where available.
+
+Build note:
+- The execution sandbox does not contain the .NET SDK, so dotnet build cannot be run here.
+- XAML was parsed successfully as XML after the update.

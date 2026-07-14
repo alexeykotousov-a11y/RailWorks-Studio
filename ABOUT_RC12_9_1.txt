@@ -1,0 +1,14 @@
+RC12.9.1 — Multilingual Localization Preparation
+
+Added localization foundation for future English, German and Spanish UI translation.
+
+Included cultures:
+- ru-RU — default Russian UI
+- en-US — English fallback and translation base
+- de-DE — German dictionary skeleton with primary UI terms
+- es-ES — Spanish dictionary skeleton with primary UI terms
+
+Technical RailWorks terms intentionally remain unchanged where needed:
+Provider, Product, Blueprint, Asset, Recovery, AI Recovery Core.
+
+This hotfix does not change scanner, recovery, AI, validation or auto recovery logic.

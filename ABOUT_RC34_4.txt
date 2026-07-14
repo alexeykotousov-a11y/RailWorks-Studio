@@ -1,0 +1,3 @@
+RailWorks Studio RC34.4 — Asset Usage & Dependency Engine
+
+Добавлен движок «Где используется» для рабочей области недостающих объектов.

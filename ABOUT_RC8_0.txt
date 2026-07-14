@@ -1,0 +1,24 @@
+RailWorks Asset Inspector Pro
+RC8.0 — Asset Manager Platform
+
+Base version:
+RC7.5 — Asset Repair Engine
+
+Added in RC8.0:
+- Library Explorer with Provider -> Product -> Blueprint navigation.
+- Blueprint Inspector with type, path, size, modified date, dependency count, missing dependencies, reverse references and route usage count.
+- Dependency Visualizer remains compatible with the existing Full Blueprint Reference Engine.
+- Asset Health Dashboard: Missing, Broken, Duplicate, Unused and Integrity Score.
+- Duplicate Cleaner: duplicate blueprint candidates and empty folder cleanup candidates.
+- Asset Usage Analyzer: selected-route usage of indexed blueprints and safe recommendations.
+- Smart Cache integration using the existing AssetDatabaseIndex cache and changed-index rebuild flow.
+- RC7.x architecture compatibility preserved.
+- Commercial UI updated to RC8.0 Asset Manager Platform.
+
+Usage:
+1. Open the project in Visual Studio 2022.
+2. Set RailWorksStudio.App as startup project.
+3. Select route folder and Assets folder.
+4. Run Scan Route when route analysis is needed.
+5. Click Asset Manager to build the RC8.0 asset management workspace.
+6. Use Export Manager to save the RC8.0 report as JSON.

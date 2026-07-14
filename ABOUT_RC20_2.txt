@@ -1,0 +1,19 @@
+RailWorks Studio RC20.2 — Dark Theme Control Cleanup
+
+Purpose:
+- Eliminate remaining standard WPF light-state artifacts across commercial UI controls.
+
+Changes:
+- Updated visible version labels to RC20.2.
+- Added focus-safe dark styling for primary controls.
+- Added dark ComboBox and ComboBoxItem templates.
+- Improved DataGrid row/cell focus behavior and dark scrolling settings.
+- Improved route ListBoxItem selection/hover template.
+- Converted AIRecoveryView from legacy light panels to dark commercial theme.
+
+Business logic:
+- No scan, AI Recovery, resolver, service or domain algorithm changes.
+
+Build note:
+- dotnet CLI is unavailable in the execution environment used to prepare this package.
+- XAML was parsed as valid XML.

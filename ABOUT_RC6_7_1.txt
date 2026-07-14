@@ -1,0 +1,10 @@
+RailWorks Asset Inspector Pro
+RC6.7.1 — Export Hotfix
+
+Changes:
+- Fixed ambiguous SaveFileDialog reference in WPF export flow.
+- Replaced unqualified SaveFileDialog with explicit Microsoft.Win32 alias.
+- Kept WinForms only for FolderBrowserDialog.
+- No UI/architecture changes beyond export compile hotfix.
+
+Build target: .NET 8 WPF Windows

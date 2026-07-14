@@ -1,0 +1,16 @@
+RailWorks Studio / RailWorks Asset Inspector Pro
+RC12.7 — AI Recovery Validation & Audit
+
+Based on: RC12.6.1 Commercial AI Recovery Engine Hotfix
+
+Added:
+- AI recovery validation service
+- false-positive protection levels: Trusted / Review / Blocked
+- validation result model with provider/product/blueprint/path checks
+- AI recovery audit log
+- explainability report chain for every commercial recovery decision
+- Validation & Audit tab under AI Recovery Core
+- validation dashboard counters in MainViewModel
+
+Purpose:
+RC12.7 converts commercial AI recommendations into auditable, explainable and safer recovery decisions before future automatic recovery workflows.

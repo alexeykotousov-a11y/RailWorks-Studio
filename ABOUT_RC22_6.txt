@@ -1,0 +1,4 @@
+RailWorks Studio RC22.6 — Scenario Analysis Performance & Stability
+
+Stabilization and performance pass for Scenario Analysis Workspace.
+No new functional modules were added.

@@ -1,0 +1,13 @@
+RailWorks Studio RC34.8.1 — Automatic Restore Hotfix
+
+Fixes:
+- NETSDK1004 when obj/project.assets.json is absent.
+- Secondary CS0006 errors caused by Core.Application not being built.
+- Adds an MSBuild target that runs dotnet restore automatically before
+  ResolvePackageAssets when Visual Studio automatic package restore is disabled.
+- Adds a normal NuGet.Config and RESTORE_AND_BUILD.bat.
+
+Recommended first launch:
+1. Extract the ZIP to a new folder.
+2. Run RESTORE_AND_BUILD.bat once.
+3. Open RailWorksStudio.sln in Visual Studio.

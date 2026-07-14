@@ -1,0 +1,15 @@
+RailWorks Studio RC18.0 — Commercial Workspace Rebuild
+
+Implemented a new commercial-level WPF workspace shell.
+Scope: UI-only rebuild of MainWindow.xaml. Business logic, services, ViewModel, models and scanning algorithms were not changed.
+
+Included:
+- New top header with product name, version, settings and theme placeholder.
+- Ribbon/toolbar sections: Routes, Scan, AI Recovery, Library, Reports, Tools, Database, Help.
+- Left routes panel with test route data.
+- Central workspace with KPI cards, results table and analysis area.
+- Right AI Recovery panel with status, recommendations, journal and quick actions.
+- Bottom status bar with route, files, time, memory and application state.
+- Prepared progress bar placeholder for scan percent display.
+
+Compatibility: classic WPF / .NET 8, Visual Studio 2022. No WinUI/UWP-only properties used.

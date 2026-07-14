@@ -1,0 +1,9 @@
+RailWorks Asset Inspector Pro
+RC9.1.6.1 — Statistics Dashboard Hotfix
+
+Fixes:
+- Added missing WPF resource TextMutedBrush.
+- Prevents XamlParseException during InitializeComponent().
+- Keeps RC9.1.6 Statistics Dashboard functionality unchanged.
+
+Build source: RC9.1.6 Statistics Dashboard.

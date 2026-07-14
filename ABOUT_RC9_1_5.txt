@@ -1,0 +1,16 @@
+RailWorks Asset Inspector Pro
+RC9.1.5 — Visual Library Browser
+
+Built from: RC9.1.4.1 — Safe Cleanup Engine Hotfix
+
+Added:
+- Visual Library Browser tab inside Asset Library RC9.0/RC9.1 area.
+- Provider → Product → Blueprint navigation tree.
+- Search/sort-ready blueprint/file table.
+- Browser statistics: providers, products, blueprint/file rows.
+- Browser data in exported Library Management JSON.
+- Commercial Dashboard metrics for browser readiness.
+
+Safety:
+- No files are moved, modified, or deleted.
+- Safe Cleanup Engine remains preview-only.

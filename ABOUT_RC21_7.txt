@@ -1,0 +1,11 @@
+RailWorks Studio RC21.7 — Route Analysis Final Integration
+
+Final integration pass for the existing Route Analysis workspace.
+No new route-analysis modules were introduced.
+
+Implemented:
+- unified integration status for Route Information, Structure, Health and Content Intelligence;
+- integrated score and pipeline text in the existing Route Information Center area;
+- cache-aware analysis mode indicator;
+- consolidated update path for all Route Analysis panels;
+- final RC21 integration report.

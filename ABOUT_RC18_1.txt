@@ -1,0 +1,21 @@
+RailWorks Studio RC18.1 — Commercial Shell
+
+Scope:
+- Rebuilt the visible MainWindow shell to match the approved commercial dark workspace direction.
+- Added commercial header with product name, version, user/settings/theme placeholders.
+- Added ribbon navigation for Routes, Scan, AI Recovery, Library, Reports, Tools, Database, Help.
+- Added left Routes Library shell with search/filter placeholders, test route entries, and route/assets/library path inputs preserved.
+- Added central workspace shell: route title, KPI containers, scan results container, scan progress placeholder.
+- Added right AI Recovery Assistant shell with status, suggestions, log and existing command buttons.
+- Added bottom status bar with Ready, route, files, scan percentage, time and memory placeholders.
+
+Restrictions respected:
+- No business logic changes.
+- No scanner, recovery, service, ViewModel or model changes.
+- MainWindow.xaml only changed for visible UI shell.
+- All existing x:Name controls required by MainWindow.xaml.cs are preserved.
+- WPF-compatible XAML only; no WinUI/UWP APIs and no LetterSpacing.
+
+Build note:
+- The package was XML-validated in the sandbox.
+- dotnet build could not be executed in this environment because the .NET SDK is not installed in the sandbox.

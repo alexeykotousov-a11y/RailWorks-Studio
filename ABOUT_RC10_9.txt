@@ -1,0 +1,20 @@
+RailWorks Studio / RailWorks Asset Inspector Pro
+RC10.9 — Recovery Release Candidate Freeze
+
+Base version:
+RC10.8 — Recovery Rollback Manager
+
+What was added:
+- RC10.9 Release Freeze audit for the full RC10 recovery platform.
+- Module readiness table covering RC10.0 through RC10.8.
+- Freeze Score calculated from recovery, matcher, action planner, automatic engine, validation, session, integrity and rollback readiness.
+- Release checklist with blocking/non-blocking gates.
+- New UI tab: Release Freeze RC10.9.
+- JSON export: RailWorks_RecoveryReleaseFreeze_RC10_9.json.
+- Release status: Release Ready / Release Review / Blocked.
+
+Purpose:
+RC10.9 is the stabilization checkpoint before moving to RC11. It does not replace the recovery engine; it verifies that all recovery modules are internally consistent, auditable, and ready for controlled testing.
+
+Safety:
+No automatic file writes are performed by RC10.9. The feature only audits existing recovery data and produces a release-freeze report.

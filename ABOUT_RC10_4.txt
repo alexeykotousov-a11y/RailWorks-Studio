@@ -1,0 +1,24 @@
+RailWorks Asset Inspector Pro
+RC10.4 — Automatic Recovery Engine
+
+Base version:
+RC10.3 — One-Click Recovery Pipeline
+
+What was added:
+- Automatic Recovery Engine service.
+- Dry-run recovery execution plan generated from RC10 Recovery Platform output.
+- Source file validation before any write operation.
+- Backup path planning for each recovery operation.
+- Safety gates: Ready / Review / Blocked / risk-blocked operations.
+- Transaction log for recovery planning and future execution.
+- New UI tabs: Automatic Engine RC10.4 and Transaction Log.
+- Recovery JSON now includes AutomaticRecovery result, operations, and log.
+
+Safety model:
+- The normal RC10.4 UI build performs dry-run planning only.
+- No files are changed during Recovery Platform analysis.
+- Write execution is implemented in the engine service but requires explicit allowWrites=true in code.
+- Every write-capable operation has planned backup and rollback paths.
+
+Next recommended stage:
+RC10.5 — Controlled One-Click Recovery UI, where execution can be exposed behind a clear confirmation and backup requirement.

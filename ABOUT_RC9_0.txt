@@ -1,0 +1,48 @@
+RailWorks Asset Inspector Pro
+RC9.0 — Asset Library Management Platform
+
+Base version:
+RC8.4.1 — Stability Hotfix
+
+Added in RC9.0:
+1. Library Manager
+   - Central view of the RailWorks Assets library by provider/product.
+   - Uses the existing smart asset index and does not modify game files.
+
+2. Package Registry
+   - Builds a provider/product registry from installed Assets.
+   - Shows blueprint count, file count, package size, status and recommendation.
+
+3. Installed Package Detector
+   - Detects installed package footprints in the current Assets folder.
+   - Calculates package completeness score and evidence summary.
+
+4. Backup Manager
+   - Creates safe backup planning records for managed packages.
+   - RC9.0 is planning-only: no files are copied automatically.
+
+5. Restore Manager
+   - Builds restore-point planning entries from backup scopes.
+   - Keeps rollback logic explicit and safe for future apply workflows.
+
+6. Integrity Monitor
+   - Surfaces package registry, installed detector, asset manager, intelligence and package builder risks.
+   - Critical/warning/info severity model for commercial support readiness.
+
+7. Commercial Dashboard
+   - Adds business-facing readiness metrics: managed packages, installed packages, backup plans, restore points, integrity issues and commercial readiness score.
+
+UI changes:
+- Window title updated to RC9.0.
+- New top-level buttons:
+  - Library Manager
+  - Export Library
+- New tab:
+  - Asset Library RC9.0
+- Export supports:
+  - Full RC9.0 Library Management report JSON
+  - Package Registry JSON
+
+Safety:
+- RC9.0 does not delete, overwrite, restore or copy files automatically.
+- Backup/restore features are implemented as safe management plans for the next controlled stage.

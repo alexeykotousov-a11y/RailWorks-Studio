@@ -1,0 +1,12 @@
+RailWorks Studio RC16.6 — Performance, Async & Resource Safety Pass
+
+Stabilization-only release.
+
+Changes:
+- Added centralized FileSystemSafety helper.
+- Replaced risky recursive Directory.EnumerateFiles calls in critical scan paths.
+- Replaced risky recursive Directory.EnumerateDirectories calls in critical analysis paths.
+- Added safer per-folder exception handling for large Assets and Routes trees.
+- Preserved existing functionality and report formats.
+
+No new major features were added.

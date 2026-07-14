@@ -1,0 +1,19 @@
+RailWorks Studio RC26.1 — Commercial Performance & Memory Optimization
+
+Real source-code changes included:
+- FileSystemSafety now uses streaming Directory.EnumerateFiles/EnumerateDirectories instead of Directory.GetFiles/GetDirectories array materialization.
+- Added reusable CountFiles/CountDirectories helpers to avoid repeated LINQ Count() allocations during large route and scenario scans.
+- RouteStructureAnalyzerService now uses centralized streaming counters for scenarios, route files and blueprint counts.
+- ScenarioStructureAnalyzerService, ScenarioHealthSummaryService and ScenarioContentIntelligenceService now use FileSystemSafety for safe limited traversal instead of direct recursive Directory.EnumerateFiles calls.
+- RouteContentIntelligenceService now limits expensive commercial preview scans and provider-signal sampling to bounded streaming windows.
+- MainWindow route validation/status helpers now use centralized streaming counters and bounded provider sampling.
+- WPF DataGrid virtualization/recycling is enabled globally and explicitly for the main missing-assets results grid to reduce UI memory pressure on large scans.
+
+Compatibility:
+- WPF / .NET 8 project structure preserved.
+- No WinUI/UWP dependencies added.
+- No report-only substitution: source files and XAML were changed.
+
+Build verification:
+- Full Visual Studio/MSBuild build was not executed in this sandbox because the dotnet SDK is not installed here.
+- Static checks performed: XAML XML parse succeeded; changed C# files passed basic brace-balance checks.

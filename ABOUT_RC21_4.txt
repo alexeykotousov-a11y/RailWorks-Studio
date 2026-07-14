@@ -1,0 +1,25 @@
+RailWorks Studio RC21.4 — Route Content Intelligence
+
+Base version:
+RailWorksStudio_RC21_3_Route_Health_Summary
+
+Implemented:
+- Added RouteContentIntelligenceService in Core.Application.
+- Added route content complexity score.
+- Added scenario density indicator.
+- Added estimated provider signal count.
+- Added top file-type summary for selected route folders.
+- Added detected standard route folders summary.
+- Added content-focus detection: networks, scenery, terrain, mixmap and scenarios.
+- Added recommended scan profile for quick/full/staged route analysis.
+- Integrated the new block into the WPF commercial workspace.
+
+Compatibility:
+- WPF .NET 8 compatible.
+- No WinUI/UWP API usage.
+- No unsupported WPF properties such as LetterSpacing.
+- Existing scanning and recovery algorithms were not changed.
+
+Validation in sandbox:
+- MainWindow.xaml parsed successfully as XML.
+- dotnet build could not be executed because .NET SDK is not installed in the sandbox environment.

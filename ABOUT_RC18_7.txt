@@ -1,0 +1,4 @@
+RailWorks Studio RC18.7 — Visual Polish
+
+Commercial UI visual polish stage.
+Business logic is unchanged.

@@ -1,0 +1,6 @@
+RailWorks Studio RC18.2 — KPI Cards Panel
+
+Changed UI only. Business logic, services, models and ViewModels were not modified.
+Implemented commercial KPI cards for Installed, Missing, Problems and Restored metrics.
+Prepared KPI visual hierarchy for the approved RC18 commercial workspace mockup.
+Compatible with classic WPF/.NET 8; no WinUI/UWP-only properties were used.

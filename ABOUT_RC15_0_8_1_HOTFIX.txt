@@ -1,0 +1,4 @@
+RC15.0.8.1 Hotfix
+
+Fixed XAML XML parse error in AIRecoveryKnowledgeView.xaml by escaping ampersand as &amp;.
+Base: RC15.0.8 Knowledge Database UI & Reports.

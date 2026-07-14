@@ -1,0 +1,18 @@
+RailWorks Asset Inspector Pro
+RC10.6 — Recovery Session Manager
+
+Base: RC10.5 — Recovery Validation & Report Center
+
+Implemented in this release:
+- Recovery Session Manager service.
+- Save/load recovery sessions as .rwsession.json files.
+- Session checkpoints for recovery cards, matcher, execution plan, automatic dry-run and validation report.
+- Recovery history table with status, score, missing assets, package plans and ready/blocked operations.
+- UI buttons: Save Session / Load Session.
+- New tab: Session Manager RC10.6.
+- Loaded sessions restore all recovery grids without rescanning.
+
+Safety:
+- No game files are modified by RC10.6.
+- Session files are JSON snapshots only.
+- Automatic recovery remains dry-run/planning only.

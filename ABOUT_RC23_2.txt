@@ -1,0 +1,17 @@
+RailWorks Studio RC23.2 — Dependency Intelligence Workspace Foundation
+
+Base: RC23.1 Dependency Graph Engine
+
+Added:
+- DependencyGraphWorkspaceService for graph-level intelligence after route scan.
+- Dependency kind summary for Route, Scenario, Provider, Product, Blueprint, Rolling Stock, Track Rules, Loft, Scenery and Signals.
+- Provider/product impact summary for dependency review.
+- Visualization-ready node projection with depth and edge degree counters.
+- Missing dependency review queue with recommended operator actions.
+- MainViewModel bindings prepared for future WPF visualization panels.
+
+Compatibility:
+- WPF .NET 8 / Visual Studio 2022 compatible.
+- No WinUI/UWP APIs.
+- Existing RC21-RC22 scan algorithms are not modified.
+- RC23.1 graph engine remains the source of dependency graph data.

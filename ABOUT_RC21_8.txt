@@ -1,0 +1,24 @@
+RailWorks Studio — RC21.8 Route Analysis Commercial Freeze
+
+Purpose:
+Final commercial freeze for the RC21 Intelligent Route Analysis Platform.
+
+Scope:
+- No new functional modules were added.
+- Existing RC21 panels were preserved and locked as the final Route Analysis workspace.
+- Window/version labels were updated to RC21.8.
+- Documentation was added for the RC21 freeze point.
+- Route Analysis remains read-only and does not modify Train Simulator route files.
+
+Frozen RC21 areas:
+- Route Information Center
+- Route Structure Analyzer
+- Route Health Summary
+- Route Content Intelligence
+- Route Analysis Final Integration
+
+Compatibility:
+- WPF / .NET 8
+- Visual Studio 2022
+- No WinUI/UWP API usage
+- No unsupported classic WPF properties such as LetterSpacing

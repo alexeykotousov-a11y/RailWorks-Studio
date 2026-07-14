@@ -1,0 +1,11 @@
+RailWorks Asset Inspector Pro - RC6.8 Missing Asset Package
+
+Added:
+- One-click Missing Asset Package ZIP creation.
+- MissingAssets.csv manifest.
+- ProviderProductSummary.csv.
+- FixSuggestions.csv.
+- PackageManifest.txt.
+- InstallPlan.txt draft.
+
+The package is safe: it contains manifests and recommendations only, not copyrighted asset files.

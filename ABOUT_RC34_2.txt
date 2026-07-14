@@ -1,0 +1,9 @@
+RailWorks Studio RC34.2 — Live Route Explorer Engine
+
+This release adds a live Russian-language route structure explorer:
+- real folder and file structure reading;
+- searchable TreeView;
+- expand/reset controls;
+- file counters;
+- double-click details;
+- initial "Где используется" usage index foundation.

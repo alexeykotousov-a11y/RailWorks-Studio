@@ -1,0 +1,19 @@
+RailWorks Asset Inspector Pro
+RC10.5 — Recovery Validation & Report Center
+
+Base: RC10.4 — Automatic Recovery Engine
+
+Added:
+- Recovery Validation Report service.
+- Validation checks for input data, package plans, candidate matching, execution plan, automatic dry-run, blocking risks and confidence score.
+- Release Status: Ready / Review / Blocked.
+- Release Score calculation.
+- Report Center rows for user-facing recovery summary.
+- New UI tabs: Validation RC10.5 and Report Center RC10.5.
+- Recovery export now includes validation report data.
+- Backup folder version updated to RC10_5.
+
+Safety:
+- Planning and validation do not modify game files.
+- Automatic recovery remains protected by dry-run safety gates.
+- Blocked packages must be reviewed before execution.

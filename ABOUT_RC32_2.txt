@@ -1,0 +1,11 @@
+RailWorks Studio RC32.2 — Production UX Integration & Command Accessibility
+
+Выполнено:
+- добавлен production UX layer для коммерческого этапа RC32.2;
+- расширены Ribbon-команды ToolTip-подсказками и AutomationProperties.Name;
+- добавлены горячие клавиши Ctrl+N, Ctrl+O, Ctrl+S, F5–F10, Esc;
+- статус и command audit теперь показывают RC32.2 Production UX Integration;
+- сохранена совместимость существующего workflow RC31.5 и безопасные CanExecute-состояния;
+- добавлен сервис ProductionUxIntegrationService с расчетом UX readiness.
+
+Цель этапа: повысить ощущение готового коммерческого приложения, убрать молчаливые команды и подготовить интерфейс к production-readiness проверке.

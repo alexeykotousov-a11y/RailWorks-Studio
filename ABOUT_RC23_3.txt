@@ -1,0 +1,16 @@
+RC23.3 — Dependency Impact Analysis Engine
+
+Added a new Dependency Impact Analysis layer on top of RC23.1/RC23.2 Dependency Graph data.
+
+Implemented:
+- DependencyImpactAnalysisService.
+- Provider impact scoring by provider/product/blueprint coverage.
+- Critical node ranking using graph connectivity and missing status.
+- Missing dependency blocker list with operator recovery actions.
+- MainViewModel collections and KPI properties for future WPF visualization.
+
+Compatibility:
+- WPF classic / .NET 8 compatible.
+- No WinUI/UWP APIs.
+- Existing RC21–RC22 scanning algorithms are not changed.
+- RC23.1 graph engine and RC23.2 workspace layer remain backward compatible.

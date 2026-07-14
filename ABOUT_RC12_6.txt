@@ -1,0 +1,17 @@
+RailWorks Studio RC12.6 — Commercial AI Recovery Engine
+
+This release extends RC12.5 with a commercial decision layer for AI Asset Recovery Core.
+
+Added:
+- CommercialAiRecoveryEngineService.
+- Asset-level commercial recovery decisions.
+- Package-level commercial recovery plans.
+- Risk register for false positives, ambiguity, weak knowledge coverage and client reporting.
+- Client-ready / operator approval / knowledge required classification.
+- Commercial readiness score and executive summary fields.
+- New UI tab: AI Recovery Core -> Commercial AI Recovery.
+
+Compatibility:
+- Built from the last working RC12.5 ZIP.
+- Existing scan, knowledge, pattern recognition, similar matching and auto recovery recommendation flows are preserved.
+- No cloud dependency and no external services.

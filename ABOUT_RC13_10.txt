@@ -1,0 +1,15 @@
+RC13.10 — Commercial Restore Center Finalization
+
+Добавлено:
+- единый Commercial Restore Center для ветки RC13;
+- сводный commercial readiness score;
+- финальное решение CenterStatus: NoData / Blocked / OperatorReview / CommercialReady;
+- объединение Resolver, Dry-Run, Preview, Recommendations, Wizard, Quality Dashboard, One-Click Gate и Verification;
+- таблица решений по ключевым областям восстановления;
+- экспорт RailWorks_CommercialRestoreCenter_RC13_10.csv;
+- сохранена обратная совместимость RC13.0–RC13.9.
+
+Безопасность:
+- One-Click Restore не запускается автоматически;
+- Restore Center является центром принятия решения и аудита;
+- реальные операции остаются только через Safe Restore RC13.2 и Ready-операции.

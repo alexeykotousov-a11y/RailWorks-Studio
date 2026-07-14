@@ -1,0 +1,10 @@
+RailWorks Studio RC21.3 — Route Health Summary
+
+Adds quick health/readiness analysis for the selected route:
+- health score;
+- structural findings;
+- recommended actions;
+- deep-scan readiness;
+- largest route files sample.
+
+This stage extends RC21 Intelligent Route Analysis Platform without changing existing scan algorithms.

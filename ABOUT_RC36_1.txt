@@ -1,0 +1,5 @@
+RailWorks Studio RC36.1 — Adaptive Workspace & Context-Aware Interface
+
+Base: confirmed stable RC36.0.
+Changes: adaptive Ribbon tab selection, route-dependent action visibility, recovery context activation, context badge, workspace-aware navigation.
+Compatibility: .NET 8 WPF / Visual Studio 2022.

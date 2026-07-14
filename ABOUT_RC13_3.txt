@@ -1,0 +1,15 @@
+RailWorks Asset Inspector Pro
+RC13.3 — Restore Preview & Conflict Review
+
+Base: RC13.2.1 — Safe Restore Engine Hotfix
+
+Added:
+- RC13.3 Conflict Review tab for restore operations.
+- Risk level classification for Ready / Review / Blocked restore operations.
+- Operator decision text for each planned recovery operation.
+- CSV export of the restore preview and conflict review plan.
+- Preserved RC13.2 safe execution rules: no overwrite, restore only Ready operations, rollback remains available.
+
+Build note:
+- This package was prepared from the last confirmed working ZIP.
+- No existing public model names or previous RC13 APIs were removed.

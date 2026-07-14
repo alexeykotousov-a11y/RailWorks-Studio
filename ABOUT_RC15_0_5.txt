@@ -1,0 +1,7 @@
+RailWorksStudio RC15.0.5 - Real Time Restore Monitor
+
+Added:
+- live restore monitoring models
+- progress event pipeline foundation
+- dashboard state tracking
+- integration layer for Live AI Restore Engine

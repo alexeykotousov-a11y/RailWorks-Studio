@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <AssemblyName>RailWorksStudio.App</AssemblyName>
+    <RootNamespace>RailWorksStudio.App</RootNamespace>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Version>39.2.0</Version>
+    <AssemblyVersion>39.2.0.0</AssemblyVersion>
+    <FileVersion>39.2.0.0</FileVersion>
+    <InformationalVersion>RC39.2.0 Predictive Recovery Foundation</InformationalVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\RailWorksStudio.Core.Application\RailWorksStudio.Core.Application.csproj" />
+    <ProjectReference Include="..\RailWorksStudio.Core.Domain\RailWorksStudio.Core.Domain.csproj" />
+  </ItemGroup>
+
+</Project>

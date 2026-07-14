@@ -1,0 +1,12 @@
+RailWorks Studio RC16.0 — Architecture Audit & Code Quality
+
+This release is a stabilization/audit pass based on RC15.0.8.2 WPF Compatibility Hotfix.
+
+Main changes:
+- Removed Windows Forms dependency from WPF app.
+- Replaced WinForms FolderBrowserDialog with native .NET 8 WPF OpenFolderDialog.
+- Added CancellationTokenSource cleanup on MainWindow close.
+- Added architecture audit report.
+- Checked project references, TODO/FIXME/NotImplementedException markers, WinForms/WPF ambiguity risks, and XML/XAML structure.
+
+No large product features were added in this RC16.0 pass.

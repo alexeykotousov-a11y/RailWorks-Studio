@@ -1,0 +1,4 @@
+RailWorks Studio RC16.8 — Release Structure & Documentation Audit
+
+This stabilization pass adds project structure documentation and a repeatable release readiness checklist.
+No new product features were added.

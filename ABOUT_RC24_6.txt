@@ -1,0 +1,3 @@
+RailWorks Studio RC24.6 — One Click Recovery Preparation
+
+Adds a read-only preparation layer that converts Commercial Resolution Workspace decisions into preflight checks, recovery batches and dry-run operations for the future One Click Recovery execution engine.

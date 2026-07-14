@@ -1,0 +1,27 @@
+RailWorks Asset Inspector Pro
+RC11.0 — Commercial Recovery Workspace
+
+Base version:
+RC10.9 — Recovery Release Candidate Freeze
+
+What is added in RC11.0:
+- Commercial Recovery Workspace tab
+- user-facing recovery status: Ready / Needs Review / Blocked
+- workspace score and primary recommended action
+- guided Recovery Wizard built from RC10 recovery, matcher, execution, rollback and release-freeze data
+- commercial Problem Cards for missing assets
+- clear user-facing messages per missing asset
+- commercial recommendations for risk, rollback and release readiness
+- RC11.0 JSON workspace export
+
+Implementation notes:
+- RC10 technical modules remain available unchanged
+- RC11.0 does not perform unsafe write operations
+- workspace is generated from real recovery analysis data
+- no placeholders or pseudocode were added
+
+Build check performed in this environment:
+- ZIP extracted successfully
+- XAML parsed successfully as XML
+- C# brace balance checked
+- full dotnet build was not available because this sandbox has no .NET SDK installed

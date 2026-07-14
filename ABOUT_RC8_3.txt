@@ -1,0 +1,23 @@
+RailWorks Asset Inspector Pro
+RC8.3 — Route Optimizer Foundation
+
+Base: RC8.2 — One Click Auto Repair AI
+
+Added:
+- Route Optimizer Foundation module.
+- Route usage analysis for selected route references.
+- Required asset set estimation.
+- Optimization candidates: unused assets, heavy required assets, empty folder cleanup.
+- Missing asset impact analysis.
+- Package-level route optimization plan.
+- Safety plan for backup, archive-first workflow and route testing.
+- Export Route Optimizer report to JSON/CSV.
+
+Safety:
+- RC8.3 does not automatically delete or move files.
+- All cleanup actions are recommendations only.
+- Medium-risk candidates require backup/archive review.
+
+Compatibility:
+- Built on RC8.2 architecture.
+- Keeps RC8.0 Asset Manager, RC8.1 Asset Intelligence and RC8.2 Auto Repair AI.

@@ -1,0 +1,12 @@
+RC34.1.1 — Interactive Route Explorer Command Responsiveness Hotfix
+
+Fixes:
+- Reworked Interactive Route Explorer dependency indexing to avoid blocking the WPF UI thread during route selection.
+- Replaced heavy synchronous full dependency graph build with a fast capped provider/product/asset collector.
+- Changed explorer file counting to lightweight top-level counting so Ribbon and workspace buttons remain responsive.
+- Preserved RC34.1 TreeView foundation: Route, Network, Scenery, Terrain, MixMap, Scenarios, Providers, Products and Assets nodes.
+
+Expected result:
+- Application starts and builds without errors.
+- Ribbon and workspace buttons respond again.
+- Route structure TreeView expands without freezing the interface.

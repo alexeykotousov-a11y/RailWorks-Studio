@@ -1,0 +1,18 @@
+RailWorks Asset Inspector Pro
+RC12.9 — Russian Localization Foundation
+
+This release introduces the Russian localization foundation before RC13.
+
+Implemented:
+- main WPF interface labels translated to Russian;
+- technical RailWorks terms preserved where important: Provider, Product, Blueprint, Asset, Recovery, Confidence;
+- LocalizationService added with ru-RU and en-US dictionaries for future language switching;
+- existing scanner, recovery, AI and auto recovery logic preserved;
+- RC12.8 backward compatibility preserved.
+
+Recommended validation:
+1. Open solution in Visual Studio.
+2. Run Rebuild Solution.
+3. Launch the app and check that the UI opens correctly.
+4. Run a normal route scan.
+5. Verify AI Recovery Core tabs still populate after scan.

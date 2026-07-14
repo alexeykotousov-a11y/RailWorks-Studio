@@ -1,0 +1,6 @@
+RailWorks Studio RC17.9 — Commercial UI Freeze & Release Candidate Baseline
+
+This package freezes the commercial UI baseline after RC17 polishing passes.
+No business logic, service layer, scanner or AI recovery algorithms were changed in this step.
+
+Validation required in Visual Studio: clean build, launch MainWindow, smoke-test route selection, scan, export and AI Recovery screens.

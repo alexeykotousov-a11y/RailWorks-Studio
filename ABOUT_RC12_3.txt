@@ -1,0 +1,22 @@
+RailWorks Studio / RailWorks Asset Inspector Pro
+RC12.3 — Similar Asset Matching
+
+Base version:
+RC12.2 — Pattern Recognition Engine
+
+What is new:
+- Added SimilarAssetMatchingEngineService.
+- Added similar missing asset clustering by package, semantic type, folder signature and file signature.
+- Added explainable similarity score and strength classification.
+- Added group members view for reviewing all related missing assets in one recovery cluster.
+- Added report counters for similar match groups, strong matches and review matches.
+- Integrated Similar Asset Matching into AI Asset Recovery Core after Pattern Recognition.
+- Added UI tab: AI Recovery Core -> Similar Asset Matching.
+
+Commercial value:
+This stage allows the product to recognize that multiple missing assets probably belong to the same recoverable origin. Instead of treating every missing blueprint as an isolated problem, the application can now group related failures into actionable recovery clusters.
+
+Compatibility:
+- Existing RC11/RC12 scanner behavior is preserved.
+- Existing resolver fallback is preserved.
+- Existing AI Recovery Core, Knowledge Core and Pattern Recognition views remain compatible.

@@ -1,0 +1,17 @@
+RailWorks Studio RC34.1 — Interactive Route Explorer Foundation
+
+Основа RC34 Interactive Route Explorer & Intelligent Asset Recovery.
+
+Что добавлено:
+- В рабочую область анализа маршрута встроен полноценный TreeView-обозреватель структуры маршрута.
+- Корневой узел Route раскрывает Network, Scenery, Terrain, MixMap, Scenarios и Assets.
+- Блок Assets группирует найденные blueprint-ссылки по Providers и Products.
+- Каждый узел содержит Tag/ToolTip с технической привязкой к пути или source-файлу.
+- Интерфейс подготовлен к следующей функции «Где используется».
+
+Безопасность:
+- Реализация работает в режиме read-only.
+- Списки ограничены для стабильности UI на больших маршрутах.
+- Ошибки чтения файлов не прерывают запуск приложения.
+
+Статус: RC34.1 foundation готов к проверке сборки.

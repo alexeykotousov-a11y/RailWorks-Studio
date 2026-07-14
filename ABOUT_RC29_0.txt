@@ -1,0 +1,4 @@
+RailWorks Studio RC29.0 — Workspace Functional Audit
+
+This release adds a functional readiness audit layer for the commercial workspace architecture introduced in RC28.
+It prepares the project for real data integration across Route Analysis, Scenario Analysis, Database, Tools and AI Center workspaces.

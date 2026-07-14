@@ -1,0 +1,4 @@
+RailWorks Studio RC17.1 — Professional Dashboard Redesign
+
+Commercial UI polish pass for the main dashboard.
+Business logic unchanged.

@@ -1,0 +1,4 @@
+RailWorks Studio RC24.8 — Asset Resolution Commercial Freeze
+
+Final commercial freeze stage for the RC24 Intelligent Asset Resolution Platform.
+Aggregates RC24.1-RC24.7 readiness into a read-only freeze summary.

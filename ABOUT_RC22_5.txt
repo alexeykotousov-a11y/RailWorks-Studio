@@ -1,0 +1,5 @@
+RailWorks Studio RC22.5 — Scenario Analysis Workspace Polish
+
+This release polishes the Scenario Analysis Workspace created in RC22.1–RC22.4.
+It does not add new scenario analysis functionality. The release focuses on visual consistency,
+readability, WPF-safe styling, scroll behavior, and smoother scenario list rendering.

@@ -1,0 +1,18 @@
+RC15.0.7 — AI Recovery Knowledge Database
+
+Added a local in-memory AI Recovery Knowledge Database foundation.
+
+New components:
+- AIRecoveryKnowledgeRecord.cs
+- AIRecoveryKnowledgeDatabase.cs
+- AIRecoveryKnowledgeSummary.cs
+- AIRecoveryKnowledgeDatabaseService.cs
+
+Purpose:
+- store successful and failed AI restore decisions;
+- remember missing asset -> resolved asset mappings;
+- track confidence, provider, route, usage count and verification result;
+- expose best-known fixes for future recovery decisions;
+- provide summary statistics for commercial AI Recovery Dashboard.
+
+This stage prepares the project for persistent storage in the next RC step.

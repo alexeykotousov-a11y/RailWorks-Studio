@@ -1,0 +1,25 @@
+RailWorks Asset Inspector Pro
+RC13.0 — Intelligent Asset Resolver
+
+Base version:
+RC12.9.1 — Multilingual Localization Foundation
+
+Implemented:
+- IntelligentAssetResolverService core module.
+- Indexing of local Asset libraries from folders.
+- Indexing of .ap and .zip package containers when they are valid ZIP-compatible archives.
+- Candidate search for missing Assets by provider, product, blueprint path, filename and inferred asset type.
+- Ranked recovery candidates with score, level, reason and source metadata.
+- Safe dry-run recovery plan without modifying user files.
+- Target conflict detection before restore planning.
+- JSON export for the resolver plan.
+- UI integration: library roots field, Resolver RC13 button, export button and RC13 result tabs.
+
+Safety:
+- RC13.0 does not copy, overwrite, delete or move files.
+- Restore candidates marked as Safe still require operator approval in later RC13.x stages.
+- Existing target files block automatic restore recommendations.
+
+Build note:
+- The sandbox environment used for this patch does not include the dotnet CLI, so a live dotnet build could not be executed here.
+- Static checks were completed for XAML XML validity, event-handler linkage, generated C# brace balance and package structure.

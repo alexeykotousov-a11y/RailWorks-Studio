@@ -1,0 +1,22 @@
+RailWorks Studio — RC10.8
+RC10.8 — Recovery Rollback Manager
+
+Built on top of the stable RC10.7 Recovery Audit & Integrity Guard.
+
+Added in RC10.8:
+- Recovery Rollback Manager service.
+- Rollback points generated from the real recovery execution plan and automatic recovery dry-run data.
+- Backup path and target path verification.
+- Rollback availability status: Available / Planned / Review / Blocked.
+- Rollback readiness score.
+- Safe rollback action steps.
+- Rollback audit log.
+- New UI tab: Rollback Manager RC10.8.
+- JSON export: RailWorks_RecoveryRollback_RC10_8.json.
+
+Safety model:
+- RC10.8 does not perform silent rollback actions from the UI.
+- The rollback manager verifies backup and target paths first.
+- Write rollback execution is implemented in the application service with an explicit allowWrites gate for future controlled UI activation.
+
+No stubs and no pseudo-code: rollback points are generated from real recovery operations, paths and file-system verification.

@@ -1,0 +1,9 @@
+RC25.1 — Recovery Knowledge Base Foundation
+
+Implemented:
+- Added internal Recovery Knowledge Base model.
+- Added Problem, Resolution, Confidence and Source models.
+- Added RecoveryKnowledgeBaseService for non-invasive learning from RC24.1, RC24.5, RC24.7 and RC24.8 results.
+- Added WPF/.NET 8 compatible RecoveryKnowledgeBaseViewModel for future UI visualization.
+- Preserved RC16 architecture and RC17-RC24 commercial interface compatibility.
+- No WinUI/UWP APIs were introduced.

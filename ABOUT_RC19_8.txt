@@ -1,0 +1,20 @@
+RailWorks Studio RC19.8 — Commercial Integration Freeze
+
+Purpose:
+- Freeze the commercial workspace integration baseline after RC19.1–RC19.7.
+- Keep the RC16 architecture and existing scan/recovery algorithms unchanged.
+- Prepare the application for the next development phase after the integrated commercial workspace.
+
+Included integration baseline:
+- Real Routes Workspace.
+- Real KPI Dashboard.
+- Live Results Grid.
+- Live Progress System.
+- AI Workspace Integration.
+- Live StatusBar.
+- Workspace Persistence.
+
+Notes:
+- Business logic was not changed in this freeze pass.
+- Visual shell and integration entry points are preserved.
+- Version labels were aligned to RC19.8.

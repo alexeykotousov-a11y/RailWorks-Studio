@@ -1,0 +1,10 @@
+RailWorks Studio RC12.6.1 — Commercial AI Recovery Engine Hotfix
+
+Fixes:
+- Corrected MainViewModel collection property names for commercial AI recovery bindings.
+- Restored consistency with XAML bindings and internal update logic:
+  AiRecoveryCommercialDecisions
+  AiRecoveryCommercialPackages
+  AiRecoveryCommercialRisks
+
+This hotfix is based on RC12.6 Commercial AI Recovery Engine.

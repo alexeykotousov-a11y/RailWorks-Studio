@@ -1,0 +1,18 @@
+RailWorks Asset Inspector Pro
+RC11.4 — Recovery Workflow Automation
+
+Based on stable RC11.3 Recovery Command Center.
+
+Added:
+- Recovery Workflow Automation service.
+- Automated workflow list for recovery lifecycle.
+- Readiness gates: command center, integrity, rollback, decision and ready item gates.
+- Safe automation queue with owner, priority and status.
+- Automation score and status: Ready / Needs Review / Blocked.
+- New RC11.4 Workflow Automation tab in the commercial recovery workspace.
+- Export Workflow Automation JSON.
+
+Safety model:
+- Planning and workflow automation are read-only.
+- Write-mode recovery remains blocked when integrity, rollback or review gates fail.
+- Dry-run and rollback checks are explicitly represented before execution.

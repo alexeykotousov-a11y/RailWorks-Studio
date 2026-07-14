@@ -1,0 +1,13 @@
+RailWorks Asset Inspector Pro
+RC10.1 — Recovery Candidate Matcher
+
+Built from RC10.0 Intelligent Asset Recovery Platform.
+
+What was added:
+- Ranked local candidate matcher for each missing asset.
+- Match score based on provider, product, blueprint, filename and installed package evidence.
+- New Candidate Matcher grid in Recovery Platform.
+- Recovery JSON now exports candidate matches together with cards, package plans and safe action steps.
+- RC10.1 status text and export naming.
+
+No automatic file writing is performed by this stage. The module is read-only and prepares the evidence layer for the future one-click recovery workflow.

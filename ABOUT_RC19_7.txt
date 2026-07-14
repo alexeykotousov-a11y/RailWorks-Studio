@@ -1,0 +1,5 @@
+RailWorks Studio RC19.7 — Workspace Persistence
+
+This release adds persistence for the commercial workspace:
+selected route, Assets path, library roots, window size, position and maximized state.
+Business logic, scanners, AI Recovery and services are unchanged.

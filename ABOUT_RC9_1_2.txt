@@ -1,0 +1,15 @@
+RailWorks Asset Inspector Pro
+RC9.1.2 — Duplicate Asset Detector
+
+Added:
+- SHA-256 based duplicate file detection for the Assets library.
+- Duplicate grouping by exact file hash and size.
+- Recoverable storage calculation.
+- Duplicate Detector tab in Asset Library Management.
+- Commercial Dashboard metrics for duplicate groups and recoverable size.
+- Integrity Monitor signal for duplicate review.
+
+Safety:
+- RC9.1.2 only detects duplicates.
+- No files are deleted, moved, replaced or modified automatically.
+- Cleanup must be reviewed manually in future Safe Cleanup Engine stages.

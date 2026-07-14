@@ -1,0 +1,16 @@
+RailWorks Studio RC17.6 — Typography, Icons & Visual Consistency Pass
+
+Purpose:
+- Continue RC17 commercial UI polish without changing business logic.
+- Improve visual consistency, typography, readable labels and commercial UI accents.
+
+Scope:
+- Main window visual baseline updated to RC17.6.
+- Shared WPF resources extended with status brushes and muted surface brush.
+- TextBlock, TextBox, ComboBox and Button styles aligned around Segoe UI.
+- Header title/subtitle styles added.
+- Section caption and workflow step styles prepared for further UI polishing.
+- Route input labels shortened for cleaner professional layout.
+
+Business logic:
+- No scanner, recovery, export, route validation, AI or service logic changed.

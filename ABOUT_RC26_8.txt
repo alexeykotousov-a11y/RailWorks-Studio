@@ -1,0 +1,11 @@
+RailWorks Studio RC26.8 — Commercial Release Readiness Validation, Packaging Hygiene & Final Stabilization
+
+Code changes:
+- Added in-app commercial release-readiness validation at startup.
+- Validates AppData write access, workspace-state file health, startup-cache file health, selected route path and Assets folder availability.
+- Surfaces readiness status in the live commercial session status instead of creating a passive external report.
+- Updated product metadata/version labels to RC26.8 / 26.8.0.
+- Updated startup cache payload version and WPF title/status text for RC26.8.
+
+Build note:
+- Intended target remains WPF .NET 8 / Visual Studio 2022.

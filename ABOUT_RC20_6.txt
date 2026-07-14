@@ -1,0 +1,4 @@
+RailWorks Studio Pro RC20.6 — Workspace Functional Completion
+
+This build completes key workspace interactions: context menus, double-click actions, drag & drop support, keyboard shortcuts and quick access commands.
+Business logic was not changed.

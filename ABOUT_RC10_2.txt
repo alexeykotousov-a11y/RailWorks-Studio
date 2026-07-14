@@ -1,0 +1,13 @@
+RailWorks Studio / RailWorks Asset Inspector Pro
+RC10.2 — Recovery Action Planner
+
+Implemented:
+- Recovery execution plan built from package plans and ranked candidates.
+- Readiness gates: Ready / Review / Blocked.
+- Backup folder target calculation for every recovery package.
+- Validation and rollback instructions per package.
+- Recovery risk register with automatic-recovery blockers.
+- UI tabs: Execution Plan RC10.2 and Recovery Risks.
+- JSON export includes execution plan and risk data.
+
+No automatic file-copy/write recovery is performed in this release. RC10.2 is the safe planning layer before One-Click Recovery.

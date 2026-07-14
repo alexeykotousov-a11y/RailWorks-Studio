@@ -1,0 +1,8 @@
+RC22.2 — Scenario Structure Analyzer
+
+This release extends RC22.1 with a read-only structural preview for the selected scenario.
+It indexes scenario files, XML/BIN data files, consist signals, service signals, driver instructions,
+timetable signals, portal signals, player train signal and estimated AI train count.
+
+No route scanning or recovery algorithms were changed.
+Target platform remains classic WPF on .NET 8 / Visual Studio 2022.

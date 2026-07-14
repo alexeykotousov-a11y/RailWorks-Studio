@@ -1,0 +1,28 @@
+RailWorks Studio / RailWorks Asset Inspector Pro
+RC12.2 — Pattern Recognition Engine
+
+Base version:
+- RC12.1 — AI Knowledge Core
+
+Implemented in RC12.2:
+- Added PatternRecognitionEngineService in Core.Application.
+- Added AI pattern domain models: AiAssetPattern and AiPatternAction.
+- Extended AiAssetRecoveryReport with pattern statistics and detected pattern collections.
+- Pattern recognition now detects:
+  1. Provider/Product clusters.
+  2. Semantic type clusters.
+  3. Blueprint folder structure patterns.
+  4. Repeated candidate-origin patterns.
+- Added ranked pattern confidence, strength labels and recommended pattern actions.
+- Integrated pattern recognition into AiAssetRecoveryCoreService after Knowledge Core generation.
+- Added Pattern Recognition tab to AI Recovery Core UI.
+- Added ViewModel collections and counters for detected patterns and pattern actions.
+
+Compatibility:
+- Existing RC12.1 AI Knowledge Core behavior is preserved.
+- Existing scanner, resolver, install planner and recovery workflow remain backward compatible.
+- No cloud calls, no external dependencies, no placeholder code.
+
+Build note:
+- This package was statically checked in the sandbox: C# brace balance and XAML XML validation passed.
+- Final build validation should be performed in Visual Studio using Rebuild Solution.

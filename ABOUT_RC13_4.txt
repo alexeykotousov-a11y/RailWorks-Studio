@@ -1,0 +1,15 @@
+RC13.4 — Restore Session History & Audit Trail
+
+Built from: RC13.3 — Restore Preview & Conflict Review
+
+What was added:
+- Restore Session History for every Safe Restore / Rollback run.
+- RC13.4 Audit Trail with per-operation stage, result, source, target, bytes, and message.
+- Export button: "Экспорт Audit RC13.4".
+- CSV audit export containing both session summary rows and detailed audit rows.
+- Existing RC13.0 / RC13.1 / RC13.2 / RC13.3 behavior preserved.
+
+Safety rules preserved:
+- Restore still executes only Ready operations.
+- Existing files are not overwritten.
+- Rollback still removes only files created by the last restore execution log.

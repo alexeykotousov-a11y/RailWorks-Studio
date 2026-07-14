@@ -1,0 +1,10 @@
+﻿RailWorks Studio RC31.4 — Workspace Functional Completion
+
+Base: RC31.3 Commercial Command Logic Completion
+
+This build completes workspace-level command activation:
+- workspace action cards;
+- Refresh / Analyze / Export / Validate actions;
+- safe enabled/disabled command states;
+- navigation between managed workspaces;
+- status feedback for every workspace action.

@@ -1,0 +1,17 @@
+RailWorks Studio RC20.1 — Commercial UI Consistency Pass
+
+Purpose:
+- Continue UI defect cleanup after RC20.0.
+- Remove remaining default WPF visual chrome from common controls.
+- Improve visual consistency of the commercial workspace.
+
+Changes:
+- Updated visible version labels to RC20.1.
+- Added dark ScrollViewer and ScrollBar styling.
+- Added dark ListBox and ListBoxItem styling.
+- Reworked TextBox template to avoid default white focus/content surfaces.
+- Preserved existing business logic and scanning algorithms.
+
+Build note:
+- dotnet build was not available in the execution environment.
+- MainWindow.xaml was checked as valid XML.

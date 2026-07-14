@@ -1,0 +1,15 @@
+RailWorks Studio / RailWorks Asset Inspector Pro
+RC11.2 — Commercial UX Polish & Recovery Overview
+
+Built from stable RC11.1 — Guided Recovery Assistant.
+
+Added:
+- Commercial UX Overview RC11.2.
+- Health Cards for recovery readiness, guidance, rollback safety and integrity guard.
+- Customer-facing primary message.
+- Recovery funnel with missing assets, matched candidates, ready actions, manual review and blocked actions.
+- Navigation map for normal users and advanced technical diagnostics.
+- Export of RC11.2 UX overview to JSON.
+
+Purpose:
+RC11.2 turns the RC10 recovery engine and RC11 guided assistant into a clearer commercial workspace that is easier to understand, present and use.

@@ -1,0 +1,22 @@
+RailWorks Asset Inspector Pro
+RC7.0 — Full Blueprint Reference Engine
+
+Base: RC6.8 — One Click Missing Asset Package
+
+Added:
+- Recursive Blueprint Reference Engine.
+- Dependency Explorer tree in the Commercial UI.
+- Route -> Blueprint -> child Blueprint/File dependency chain.
+- Circular/visited protection.
+- Max dependency depth protection.
+- Recursive missing references are merged into Missing Assets.
+- Reference types: Blueprint, Geometry, Texture, Script, Audio, Audio Proxy.
+- Dependency node counter and max depth status.
+
+Kept from RC6.x:
+- Route and Assets selection.
+- Assets index cache.
+- Missing Assets table.
+- Intelligent Fix Suggestions.
+- CSV/HTML reports.
+- Missing Asset Package ZIP.

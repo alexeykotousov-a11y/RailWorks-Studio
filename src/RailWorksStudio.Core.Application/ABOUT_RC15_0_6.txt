@@ -1,0 +1,3 @@
+RC15.0.6 - AI Restore Verification & Auto Learning Sync
+
+Added verification stage and learning synchronization after restore operations.

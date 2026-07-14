@@ -1,0 +1,25 @@
+RailWorks Asset Inspector Pro
+RC7.2 — Asset Package Recognition
+
+Built from RC7.1 Smart Install Planner.
+
+Added:
+- Asset package recognition for folders and ZIP archives.
+- Provider/Product detection.
+- Blueprint count per recognized product.
+- File count and package size summary.
+- Package type guessing: Infrastructure Pack, Scenery Asset Pack, Rolling Stock Add-on, Audio Pack, Environment Pack, Blueprint Package.
+- Package confidence score.
+- Package completeness score.
+- New Package Recognition tab.
+- Export Package Passport to JSON or CSV.
+
+Existing RC6.x and RC7.1 features are preserved:
+- Deep Route Scanner.
+- Blueprint Dependency Engine.
+- Asset Database Index.
+- Intelligent Missing Asset Resolver.
+- Commercial Report Engine.
+- Missing Asset Package.
+- Full Blueprint Reference Engine.
+- Smart Install Planner.

@@ -1,0 +1,19 @@
+RailWorks Asset Inspector Pro
+RC10.7 — Recovery Audit & Integrity Guard
+
+Base version:
+RC10.6 — Recovery Session Manager
+
+Added in RC10.7:
+- Recovery Integrity Guard service.
+- Full integrity audit over recovery cards, candidates, package plans, execution plan, dry-run operations, validation report and recovery session.
+- Integrity status: Ready / Review / Blocked.
+- Integrity score calculation.
+- Blocking-risk detection before automatic recovery.
+- Safety check that RC10 remains dry-run only until explicit execution is implemented.
+- New UI tab: Integrity Guard RC10.7.
+- Export Integrity JSON.
+- Recovery sessions now store the integrity audit report.
+
+Development rule:
+No pseudo-code and no UI-only placeholders. All RC10.7 data is generated from the real recovery report/session state.

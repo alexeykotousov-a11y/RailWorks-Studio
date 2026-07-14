@@ -1,0 +1,13 @@
+RailWorksStudio RC15.0.8.2 — WPF Compatibility Hotfix
+
+Base:
+RC15.0.8.1 — Knowledge Database UI & Reports Hotfix
+
+Fixes:
+- Fixed ambiguous UserControl reference in AIRecoveryKnowledgeView.xaml.cs.
+- Explicitly uses System.Windows.Controls.UserControl for WPF view inheritance.
+- Avoids conflict with System.Windows.Forms.UserControl when WinForms references are enabled in the WPF application.
+- Preserves the full Visual Studio solution/project structure.
+
+Changed file:
+src/RailWorksStudio.App/Views/AIRecoveryKnowledgeView.xaml.cs

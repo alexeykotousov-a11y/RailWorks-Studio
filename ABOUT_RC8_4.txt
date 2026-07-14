@@ -1,0 +1,17 @@
+RailWorks Asset Inspector Pro — RC8.4 Asset Package Builder
+
+Built on RC8.3 Route Optimizer Foundation.
+
+Added:
+- Asset Package Builder service.
+- Minimal route asset package plan from route references, Route Optimizer data and Asset Intelligence graph.
+- Package files list with source path, target path, type, size and status.
+- Missing package files report.
+- Provider/Product package grouping.
+- Manifest and safe copy plan.
+- JSON/CSV export.
+- Commercial UI tab and toolbar actions.
+
+Safety:
+- No source files are deleted or modified.
+- RC8.4 generates a copy/export plan only.

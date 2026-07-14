@@ -1,0 +1,11 @@
+C:\Users\79990\Downloads\RailWorksStudio_RC39_2_0_Predictive_Recovery_Foundation\src\RailWorksStudio.Core.Domain\bin\Debug\net8.0\RailWorksStudio.Core.Domain.deps.json
+C:\Users\79990\Downloads\RailWorksStudio_RC39_2_0_Predictive_Recovery_Foundation\src\RailWorksStudio.Core.Domain\bin\Debug\net8.0\RailWorksStudio.Core.Domain.dll
+C:\Users\79990\Downloads\RailWorksStudio_RC39_2_0_Predictive_Recovery_Foundation\src\RailWorksStudio.Core.Domain\bin\Debug\net8.0\RailWorksStudio.Core.Domain.pdb
+C:\Users\79990\Downloads\RailWorksStudio_RC39_2_0_Predictive_Recovery_Foundation\src\RailWorksStudio.Core.Domain\obj\Debug\net8.0\RailWorksStudio.Core.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\79990\Downloads\RailWorksStudio_RC39_2_0_Predictive_Recovery_Foundation\src\RailWorksStudio.Core.Domain\obj\Debug\net8.0\RailWorksStudio.Core.Domain.AssemblyInfoInputs.cache
+C:\Users\79990\Downloads\RailWorksStudio_RC39_2_0_Predictive_Recovery_Foundation\src\RailWorksStudio.Core.Domain\obj\Debug\net8.0\RailWorksStudio.Core.Domain.AssemblyInfo.cs
+C:\Users\79990\Downloads\RailWorksStudio_RC39_2_0_Predictive_Recovery_Foundation\src\RailWorksStudio.Core.Domain\obj\Debug\net8.0\RailWorksStudio.Core.Domain.csproj.CoreCompileInputs.cache
+C:\Users\79990\Downloads\RailWorksStudio_RC39_2_0_Predictive_Recovery_Foundation\src\RailWorksStudio.Core.Domain\obj\Debug\net8.0\RailWorksStudio.Core.Domain.dll
+C:\Users\79990\Downloads\RailWorksStudio_RC39_2_0_Predictive_Recovery_Foundation\src\RailWorksStudio.Core.Domain\obj\Debug\net8.0\refint\RailWorksStudio.Core.Domain.dll
+C:\Users\79990\Downloads\RailWorksStudio_RC39_2_0_Predictive_Recovery_Foundation\src\RailWorksStudio.Core.Domain\obj\Debug\net8.0\RailWorksStudio.Core.Domain.pdb
+C:\Users\79990\Downloads\RailWorksStudio_RC39_2_0_Predictive_Recovery_Foundation\src\RailWorksStudio.Core.Domain\obj\Debug\net8.0\ref\RailWorksStudio.Core.Domain.dll

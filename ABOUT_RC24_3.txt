@@ -1,0 +1,10 @@
+RailWorks Studio RC24.3 — Blueprint Candidate Engine
+
+This stage adds blueprint-level candidate selection to the Intelligent Asset Resolution Platform.
+It uses RC24.1 Missing Asset Resolution, RC24.2 Provider/Product Matching and the existing AssetDatabaseIndex.
+
+Compatibility rules:
+- WPF-compatible .NET 8 code only.
+- No WinUI/UWP APIs.
+- No route/scenario file modifications.
+- Existing RC21-RC23 scan algorithms remain unchanged.

@@ -1,0 +1,16 @@
+RailWorks Studio RC23.7 — Dependency Operator Briefing Engine
+
+Added a commercial operator briefing layer on top of the RC23 dependency intelligence chain.
+
+What is included:
+- New DependencyOperatorBriefingService in Core.Application.
+- Aggregated operator briefing from graph, workspace, impact analysis, path explorer, resolution plan, and validation gate.
+- Provider-level operator briefing list with priority, impact, missing item count, and repair notes.
+- Handoff checklist for route graph snapshot, missing dependency review, and validation gate clearance.
+- MainViewModel integration with ObservableCollection-ready data for future WPF visualization.
+
+Compatibility notes:
+- WPF/.NET 8 compatible.
+- No WinUI/UWP APIs.
+- No changes to RC21-RC22 scan algorithms.
+- No changes to existing dependency graph construction behavior.

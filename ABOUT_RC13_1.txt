@@ -1,0 +1,16 @@
+RailWorks Asset Inspector Pro
+RC13.1 — Recovery Plan Builder
+
+Base: RC13.0 — Intelligent Asset Resolver
+
+Implemented:
+- Converts resolver candidates into dry-run recovery operations.
+- Selects the best candidate per missing asset.
+- Validates source availability for folder and archive candidates.
+- Validates target path, target existence, duplicate destination conflicts, and source/target identity.
+- Classifies operations as Ready, ReviewRequired, or Blocked.
+- Adds RC13.1 Dry-Run operations tab to the Intelligent Asset Resolver page.
+- Keeps recovery strictly safe: no files are copied, extracted, overwritten, or deleted in RC13.1.
+
+Purpose:
+RC13.1 prepares the foundation for future approved One Click Restore while keeping the current release read-only and safe.

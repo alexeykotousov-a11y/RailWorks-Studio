@@ -1,0 +1,6 @@
+RailWorks Studio RC23.8 — Dependency Intelligence Freeze
+
+This stage adds the final RC23 Dependency Intelligence Freeze layer.
+It combines graph, workspace, impact, path, resolution, validation and operator briefing summaries into one commercial readiness snapshot.
+
+Compatibility: WPF classic, .NET 8, Visual Studio 2022.

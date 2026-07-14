@@ -1,0 +1,26 @@
+RailWorks Studio RC21.1 — Route Information Center
+
+Base: RC20.6 Workspace Functional Completion
+
+Implemented:
+- Added Route Information Center to the commercial workspace.
+- After selecting a route, the interface now displays:
+  - route name;
+  - author/developer when available in RouteProperties.xml;
+  - country heuristic;
+  - version when present;
+  - route path;
+  - installation date based on route folder creation time;
+  - route size;
+  - scenario count;
+  - provider count estimate from route metadata/files;
+  - blueprint count based on XML/BIN route files;
+  - route thumbnail if an image is present;
+  - route description when present.
+- Extended Route Properties dialog with the same RC21.1 metadata.
+- Kept existing RC20.6 scan/recovery algorithms unchanged.
+- Used only classic WPF/.NET 8-compatible APIs.
+
+Notes:
+- Build validation could not be executed in this sandbox because the .NET SDK is not installed here.
+- XAML was checked for XML well-formedness.

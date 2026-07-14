@@ -1,0 +1,4 @@
+RailWorks Studio RC16.9 — Final Architecture Freeze & Release Candidate Baseline
+
+This release freezes the RC16 architecture/code-quality baseline.
+It adds final RC16 documentation and does not introduce new functional modules.

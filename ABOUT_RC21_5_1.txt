@@ -1,0 +1,9 @@
+RailWorks Studio RC21.5.1 — Workspace Polish Hotfix
+
+Base: RC21.5 Route Analysis Workspace Polish
+
+Fixes:
+- Added missing WPF SolidColorBrush resource GreenBrush used by Route Health status chip.
+- Prevents XamlParseException during MainWindow startup.
+- Kept RC21.5 polish changes without adding new functional modules.
+- Preserves classic WPF/.NET 8 compatibility.

@@ -1,0 +1,56 @@
+RailWorks Asset Inspector Pro
+RC12.0 — AI Asset Recovery Core
+
+Base version:
+RC11.9 — RC11 Release Freeze & Handoff
+
+What was added:
+1. AI Asset Recovery Core service
+   - AiAssetRecoveryCoreService
+   - local offline fingerprint analysis
+   - ranked recovery candidates
+   - probable origin grouping by Provider/Product
+   - confidence score calculation
+   - safe recovery suggestions
+
+2. Domain model
+   - AiAssetRecoveryReport
+   - AiAssetFingerprint
+   - AiAssetOriginGroup
+   - AiAssetCandidate
+   - AiRecoverySuggestion
+
+3. Scan integration
+   - standard route scan now builds RC12 AI fingerprints
+   - AI ranked candidates are converted into Fix Suggestions
+   - fallback to previous IntelligentMissingAssetResolver is preserved
+   - existing RC11 workflow remains backward compatible
+
+4. UI integration
+   - new Analysis Workspace tab: AI Recovery Core
+   - Origins grid
+   - Ranked Candidates grid
+   - Suggestions grid
+
+5. Safety model
+   - no internet access
+   - no cloud dependency
+   - no automatic destructive action
+   - all recovery output is advisory and compatible with existing guarded recovery workflow
+
+Build verification:
+The sandbox environment does not contain the .NET SDK, therefore dotnet build could not be executed here.
+Static verification completed:
+- project extracted successfully
+- new C# files added under existing architecture
+- XAML parsed successfully as XML
+- brace balance checked for modified C# files
+
+Recommended local verification:
+1. Open RailWorksStudio.sln in Visual Studio.
+2. Rebuild Solution.
+3. Run app.
+4. Select Route folder and Assets folder.
+5. Click Scan.
+6. Open Analysis Workspace -> AI Recovery Core.
+7. Check Origins, Ranked Candidates and Suggestions.

@@ -1,0 +1,7 @@
+RailWorks Studio RC31.5 — Commercial Workflow Integration
+
+- Unified commercial workflow between Ribbon and Workspace Manager.
+- Routes, Route Analysis, Scenario Analysis, AI Center, Database, Tools and Reports are connected through shared workflow context.
+- Workspace cards now show current step, next step and readiness percentage.
+- Route and scenario context is preserved across commercial navigation.
+- Version: 31.5.0

@@ -1,0 +1,19 @@
+RC15.0.8 — Knowledge Database UI & Reports
+
+This release exposes the AI Recovery Knowledge Database to the application layer and adds report generation.
+
+Added:
+- AIRecoveryKnowledgeDashboardItem.cs
+- AIRecoveryKnowledgeDashboard.cs
+- AIRecoveryKnowledgeDashboardService.cs
+- AIRecoveryKnowledgeReport.cs
+- AIRecoveryKnowledgeReportService.cs
+- AIRecoveryKnowledgeDashboardViewModel.cs
+- AIRecoveryKnowledgeView.xaml
+- AIRecoveryKnowledgeView.xaml.cs
+
+Purpose:
+- show total knowledge records, successful / failed decisions and confidence metrics;
+- show frequent missing assets and best recovery providers;
+- prepare TXT and JSON report export;
+- connect RC15.0.7 Knowledge Database to future commercial UI screens.

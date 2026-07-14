@@ -1,0 +1,8 @@
+RailWorks Asset Inspector Pro — RC7.3.1 Installer Hotfix
+
+Hotfix changes:
+- Fixed ambiguous MessageBox reference in MainWindow.xaml.cs.
+- One Click Asset Installer now explicitly uses System.Windows.MessageBox.
+- Kept WinForms usage isolated to FolderBrowserDialog alias.
+
+Base: RC7.3 One Click Asset Installer.

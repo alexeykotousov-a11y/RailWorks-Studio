@@ -1,0 +1,12 @@
+RailWorks Studio RC26.3 — Commercial Error Handling, Diagnostics & Safe Recovery
+
+Real source-code changes in this stage:
+- Added application-level runtime diagnostics for dispatcher, unhandled and unobserved task exceptions.
+- Added safe user-facing diagnostic messages with log path for failed long operations.
+- Added safe startup initialization wrappers so non-critical workspace restore errors do not crash the UI.
+- Added centralized logging for major scan/recovery/build/export failures.
+- Added FileSystemSafety skipped-entry diagnostics for inaccessible folders during large RailWorks scans.
+- Updated commercial status version to RC26.3.
+
+Build note:
+- Visual Studio/MSBuild build was not executed in this sandbox environment because dotnet SDK/MSBuild is not installed here.

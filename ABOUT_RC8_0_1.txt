@@ -1,0 +1,8 @@
+RailWorks Asset Inspector Pro — RC8.0.1 UI Hotfix
+
+Исправлено:
+- Убраны типизированные XAML DataTemplate через x:Type для LibraryProviderNode / LibraryProductNode / LibraryBlueprintNode.
+- Library Explorer теперь использует явный ItemTemplate LibraryProviderTemplate.
+- Исправлено предупреждение MC3066 в MainWindow.xaml.
+
+База: RC8.0 Asset Manager Platform, подготовлено поверх RC7.5.

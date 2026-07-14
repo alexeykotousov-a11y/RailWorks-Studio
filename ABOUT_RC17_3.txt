@@ -1,0 +1,4 @@
+RailWorks Studio RC17.3 — Modern DataGrid & Results Workspace
+
+UI-only pass: improved result tables, row readability, column headers, tab workspace styling.
+Business logic was not changed.

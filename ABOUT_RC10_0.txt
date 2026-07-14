@@ -1,0 +1,17 @@
+RailWorks Asset Inspector Pro — RC10.0 Intelligent Asset Recovery Platform
+
+Base version: RC9.1.6.1 — Statistics Dashboard Hotfix
+
+Implemented working modules:
+- IntelligentAssetRecoveryPlatformService in Core.Application.
+- Recovery asset cards with provider/product/blueprint evidence.
+- Confidence Score for every missing asset.
+- Package-level recovery plan grouped by provider/product.
+- Safe action steps with backup/manual-review recommendations.
+- JSON export for the full recovery report.
+- WPF RC10.0 tab with Recovery Cards, Package Recovery Plan and Safe Action Steps.
+- Header buttons: Recovery RC10 and Export Recovery.
+
+Notes:
+- The platform uses the real route/assets context, existing MissingAssets collection when available, AssetDatabaseIndex, and Library Management report evidence when available.
+- It does not auto-delete or silently overwrite assets. Write actions remain behind explicit future recovery/install stages.

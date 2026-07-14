@@ -1,0 +1,17 @@
+RailWorks Studio RC25.2 — Recovery Knowledge Learning Capture
+
+Added a safe learning layer on top of RC25.1 Recovery Knowledge Base Foundation.
+
+Scope:
+- Added RecoveryKnowledgeLearningService.
+- Added persistent learning store for captured recovery observations.
+- Added learning profiles for repeated Problem/Resolution patterns.
+- Added confidence trend calculation and learned status classification.
+- Added reusable pattern DTOs for future WPF visualization.
+- Extended RecoveryKnowledgeBaseViewModel with learned patterns and learning signals.
+
+Compatibility:
+- No WinUI/UWP APIs.
+- No classic WPF-incompatible properties.
+- No changes to RC21-RC24 recovery algorithms.
+- Compatible with .NET 8 / Visual Studio 2022.

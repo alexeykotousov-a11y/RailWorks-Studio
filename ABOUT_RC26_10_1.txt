@@ -1,0 +1,9 @@
+RailWorks Studio RC26.10.1 — Empty Path Startup Hotfix
+
+Code changes:
+- TryAutoFillAssetsPath now returns safely when routePath is empty or whitespace.
+- DirectoryInfo construction is protected against invalid paths.
+- Invalid auto-fill attempts are logged to runtime diagnostics instead of interrupting startup/debugging.
+- Product/version labels advanced to RC26.10.1 / 26.10.1.
+
+This hotfix targets the System.ArgumentException: "The path is empty. (Parameter path)" startup/session issue.

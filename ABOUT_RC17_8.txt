@@ -1,0 +1,4 @@
+RailWorks Studio RC17.8 — UX Final Polish & Release Readiness UI Pass
+
+Focus: final commercial UI polish, clearer workflow hints, status footer readiness text, and AI Recovery workspace wording.
+Business logic was not changed.

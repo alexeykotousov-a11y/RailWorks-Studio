@@ -1,0 +1,9 @@
+RailWorks Studio RC16.7 — Code Cleanup, Diagnostics & Commercial Readiness Pass
+
+Focus:
+- no new large features;
+- reduce duplicated recursive file-system scan code;
+- route scan, asset index, package recognition, conflict detection and repair services now rely on centralized FileSystemSafety where practical;
+- add RC16.7 audit report.
+
+Next recommended step: RC16.8 — Warning Cleanup & Analyzer Readiness.

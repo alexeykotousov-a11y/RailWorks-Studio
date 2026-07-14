@@ -1,0 +1,18 @@
+RailWorks Asset Inspector Pro
+RC13.5 — Restore Verification & Integrity Check
+
+Base: RC13.4 — Restore Session History & Audit Trail
+
+Added:
+- RC13.5 Restore Verification report after safe restore execution.
+- Verification that restored target files exist after execution.
+- Zero-byte target detection.
+- Source/target byte-size integrity check for copied and archive-extracted files.
+- Verification counters: verified, warnings, failed.
+- New RC13.5 Verification tab in Intelligent Asset Resolver.
+- CSV export for restore verification.
+
+Safety:
+- RC13.2 overwrite protection remains unchanged.
+- RC13.4 audit trail remains unchanged.
+- Rollback clears verification data because restored files are intentionally removed.

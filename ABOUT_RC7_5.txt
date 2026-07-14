@@ -1,0 +1,14 @@
+RailWorks Asset Inspector Pro — RC7.5 Asset Repair Engine
+
+Added:
+- Asset Repair Engine service.
+- Repair recommendations for missing Blueprint references.
+- Repair recommendations from conflict detector findings.
+- Suspicious Blueprint restore checks.
+- New Asset Repair Engine tab.
+- Repair Analysis / Export Repair buttons.
+- JSON/CSV repair report export.
+
+Safety:
+- RC7.5 does not automatically delete or overwrite assets.
+- The repair engine builds a safe action plan for manual verification before restoration.

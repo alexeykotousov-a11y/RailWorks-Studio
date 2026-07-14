@@ -1,0 +1,3 @@
+RailWorks Studio RC11.8.1 — Release Readiness Hotfix
+
+Fixed build error in RecoveryReleaseReadinessCenterService: replaced missing CommercialRecoveryWorkspaceSummary.BlockedProblemCount with existing BlockedProblemCardCount.

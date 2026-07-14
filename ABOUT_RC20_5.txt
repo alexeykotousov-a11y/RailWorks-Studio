@@ -1,0 +1,6 @@
+RailWorks Studio Pro — RC20.5 Ribbon & Navigation Integration
+
+Ribbon buttons are now connected to existing workspace actions:
+Routes, Scan, AI Recovery, Library, Reports, Tools, Database and Help.
+
+Business logic, scanning algorithms, services and ViewModels were not changed.

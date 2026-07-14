@@ -1,0 +1,23 @@
+RailWorks Asset Inspector Pro
+RC11.1 — Guided Recovery Assistant
+
+Base version:
+RC11.0 — Commercial Recovery Workspace
+
+Added in RC11.1:
+- Guided Recovery Assistant service
+- user-facing next actions
+- assistant status and assistant score
+- high-priority action tracking
+- manual review counter
+- recovery decision list based on wizard steps and problem cards
+- user hints for safe commercial recovery workflow
+- new Guided Assistant RC11.1 tab
+
+Safety:
+- no destructive write operation is performed by the assistant
+- blocked items are explicitly excluded from automatic recovery guidance
+- rollback readiness remains part of the recovery decision process
+
+Build note:
+The archive is prepared from the last confirmed working RC11.0 ZIP.

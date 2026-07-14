@@ -1,0 +1,19 @@
+RailWorks Asset Inspector Pro
+RC13.2 — Safe Restore Execution Engine
+
+Based on RC13.1 Recovery Plan Builder.
+
+Implemented:
+- Real restore execution for RC13 Ready operations only.
+- Folder file copy and archive entry extraction from .zip/.ap sources.
+- Strict no-overwrite safety policy.
+- Pre-execution validation for source, target, operation state and archive availability.
+- Execution log with source, target, bytes, status and message.
+- Rollback of files created by the last RC13.2 execution.
+- UI actions: Execute Restore RC13.2 and Restore Rollback.
+- RC13.2 execution log tab in Intelligent Asset Resolver.
+
+Safety:
+- ReviewRequired and Blocked operations are never executed.
+- Existing target files are never overwritten.
+- Rollback only removes files recorded as successfully created by the last execution log.

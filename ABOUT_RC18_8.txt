@@ -1,0 +1,4 @@
+RailWorks Studio RC18.8 — Commercial UI Freeze
+
+Final freeze of the RC18 commercial workspace interface.
+Business logic, services, ViewModels and algorithms were not changed.

@@ -1,0 +1,124 @@
+{
+  "version": 4,
+  "targets": {
+    "net8.0-windows": {
+      "RailWorksStudio.Core.Application/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "RailWorksStudio.Core.Domain": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/RailWorksStudio.Core.Application.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/RailWorksStudio.Core.Application.dll": {}
+        }
+      },
+      "RailWorksStudio.Core.Domain/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/RailWorksStudio.Core.Domain.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/RailWorksStudio.Core.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "RailWorksStudio.Core.Application/1.0.0": {
+      "type": "project",
+      "path": "../RailWorksStudio.Core.Application/RailWorksStudio.Core.Application.csproj",
+      "msbuildProject": "../RailWorksStudio.Core.Application/RailWorksStudio.Core.Application.csproj"
+    },
+    "RailWorksStudio.Core.Domain/1.0.0": {
+      "type": "project",
+      "path": "../RailWorksStudio.Core.Domain/RailWorksStudio.Core.Domain.csproj",
+      "msbuildProject": "../RailWorksStudio.Core.Domain/RailWorksStudio.Core.Domain.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0-windows": [
+      "RailWorksStudio.Core.Application >= 1.0.0",
+      "RailWorksStudio.Core.Domain >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\79990\\.nuget\\packages\\": {}
+  },
+  "project": {
+    "version": "39.2.0",
+    "restore": {
+      "projectUniqueName": "C:\\Users\\79990\\Downloads\\RailWorksStudio_RC39_2_0_Predictive_Recovery_Foundation\\src\\RailWorksStudio.App\\RailWorksStudio.App.csproj",
+      "projectName": "RailWorksStudio.App",
+      "projectPath": "C:\\Users\\79990\\Downloads\\RailWorksStudio_RC39_2_0_Predictive_Recovery_Foundation\\src\\RailWorksStudio.App\\RailWorksStudio.App.csproj",
+      "packagesPath": "C:\\Users\\79990\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\79990\\Downloads\\RailWorksStudio_RC39_2_0_Predictive_Recovery_Foundation\\src\\RailWorksStudio.App\\obj\\",
+      "projectStyle": "PackageReference",
+      "configFilePaths": [
+        "C:\\Users\\79990\\Downloads\\RailWorksStudio_RC39_2_0_Predictive_Recovery_Foundation\\NuGet.Config",
+        "C:\\Users\\79990\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0-windows"
+      ],
+      "sources": {
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0-windows": {
+          "framework": "net8.0-windows7.0",
+          "targetAlias": "net8.0-windows",
+          "projectReferences": {
+            "C:\\Users\\79990\\Downloads\\RailWorksStudio_RC39_2_0_Predictive_Recovery_Foundation\\src\\RailWorksStudio.Core.Application\\RailWorksStudio.Core.Application.csproj": {
+              "projectPath": "C:\\Users\\79990\\Downloads\\RailWorksStudio_RC39_2_0_Predictive_Recovery_Foundation\\src\\RailWorksStudio.Core.Application\\RailWorksStudio.Core.Application.csproj"
+            },
+            "C:\\Users\\79990\\Downloads\\RailWorksStudio_RC39_2_0_Predictive_Recovery_Foundation\\src\\RailWorksStudio.Core.Domain\\RailWorksStudio.Core.Domain.csproj": {
+              "projectPath": "C:\\Users\\79990\\Downloads\\RailWorksStudio_RC39_2_0_Predictive_Recovery_Foundation\\src\\RailWorksStudio.Core.Domain\\RailWorksStudio.Core.Domain.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "10.0.300"
+    },
+    "frameworks": {
+      "net8.0-windows": {
+        "framework": "net8.0-windows7.0",
+        "targetAlias": "net8.0-windows",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          },
+          "Microsoft.WindowsDesktop.App.WPF": {
+            "privateAssets": "none"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.301/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

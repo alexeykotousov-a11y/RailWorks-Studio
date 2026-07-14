@@ -1,0 +1,12 @@
+RailWorks Studio RC16.3 — Service Layer & DI Stability Pass
+
+Stabilization-only release.
+No large features added.
+
+Highlights:
+- Centralized CancellationTokenSource lifecycle in MainWindow.
+- Safer cancellation/disposal on window close.
+- Internal AI recovery services moved from repeated inline creation to readonly fields.
+- Recovery platform internal service composition made explicit.
+- AI Knowledge Dashboard ViewModel now reuses dashboard service instance.
+- Added RC16_3_SERVICE_DI_STABILITY_REPORT.md.

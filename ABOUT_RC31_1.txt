@@ -1,0 +1,12 @@
+RailWorks Studio RC31.1 — Ribbon Command Completion
+
+Implemented:
+- Added central RibbonCommands RoutedUICommand catalog.
+- Registered all visible Ribbon and quick action buttons through CommandBindings.
+- Replaced direct Ribbon Click wiring with unified Command routing.
+- Preserved existing handlers and workspace navigation behavior.
+- Added RC31.1 command completion snapshot for startup/audit UI.
+- Commands now either open their target Workspace, execute safe existing action, or show a clear waiting-state message.
+
+Build note:
+The execution environment used for packaging does not include the .NET SDK, so the archive was structurally prepared and source-level checked here. The project structure and previous architecture were preserved.

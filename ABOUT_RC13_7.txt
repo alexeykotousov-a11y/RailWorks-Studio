@@ -1,0 +1,19 @@
+RC13.7 — Guided Restore Wizard
+
+Added a guided restore workflow that connects the RC13 pipeline into a single operator-friendly sequence:
+1. Resolver candidate discovery
+2. Dry-run recovery plan
+3. Conflict preview
+4. Smart recommendations
+5. Safe restore execution readiness
+6. Verification and integrity review
+
+New UI:
+- RC13.7 Guided Wizard tab in the Intelligent Asset Resolver area
+- Export Wizard RC13.7 button
+
+Safety model:
+- No overwrite behavior was changed
+- Safe Restore still executes only Ready operations
+- Verification and audit mechanisms from RC13.4/RC13.5 remain intact
+- Existing architecture and backward compatibility are preserved

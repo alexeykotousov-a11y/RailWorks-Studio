@@ -1,0 +1,3 @@
+RailWorksStudio RC15.0.3 Restore Execution Dashboard
+
+Added execution dashboard foundation, progress tracking, activity log and restore session monitoring.

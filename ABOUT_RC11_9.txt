@@ -1,0 +1,15 @@
+RailWorks Asset Inspector Pro
+RC11.9 — RC11 Release Freeze & Handoff
+
+Base: RC11.8.1 Release Readiness Hotfix.
+
+Implemented:
+- RC11 release freeze status upgraded from readiness check to final handoff center.
+- RC12 AI Recovery handoff milestone.
+- Expanded release package checklist with handoff notes.
+- Updated UI labels, export name and final primary action.
+- Safe continuation from RC11.8.1 without removing previous recovery modules.
+
+Validation note:
+- XAML was parsed successfully in this environment.
+- Full dotnet build must be checked in Visual Studio on Windows because .NET SDK is not available in the sandbox.

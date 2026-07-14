@@ -1,0 +1,8 @@
+RailWorks Studio RC34.3 — Missing Asset Workspace
+
+Commercial workspace for missing route assets:
+- Russian UI for missing assets table.
+- Provider / Product / Blueprint analysis view.
+- Usage count preparation.
+- Where-used preparation panel.
+- Row actions: show in route structure, copy path, prepare replacement.

@@ -1,0 +1,18 @@
+RailWorks Studio RC20.0 — Commercial UI Defect Elimination
+
+Цель этапа:
+- устранить белые незастилизованные области в коммерческом интерфейсе;
+- зафиксировать темную WPF-тему для стандартных элементов управления;
+- не изменять бизнес-логику, сервисы, ViewModel и алгоритмы.
+
+Изменения:
+- добавлен темный ControlTemplate для Button, включая Ribbon-кнопки;
+- исправлено визуальное состояние disabled/hover/pressed для кнопок;
+- добавлены темные стили для DataGrid, DataGridColumnHeader, DataGridRow и DataGridCell;
+- отключены горизонтальные белые ScrollBar-заглушки в Routes Library и Results Grid;
+- добавлен темный шаблон ProgressBar;
+- обновлены метки версии до RC20.0.
+
+Совместимость:
+- используется только классический WPF (.NET 8);
+- LetterSpacing, WinUI/UWP API не используются.

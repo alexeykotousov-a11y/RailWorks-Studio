@@ -1,0 +1,24 @@
+RailWorks Asset Inspector Pro
+RC13.6 — Smart Restore Recommendations
+
+Base version:
+RC13.5 — Restore Verification & Integrity Check
+
+What was added:
+- Smart Restore Recommendations report for RC13 resolver operations.
+- Priority queue for restore decisions.
+- Recommendation types: AutoRestore, ManualReview, Blocked, NoCandidate.
+- Confidence levels based on candidate score and safety state.
+- Operator action explanation for every recovery operation.
+- Safety explanation based on source/target/conflict checks and RC13.5 verification state.
+- New UI tab: RC13.6 Recommendations.
+- CSV export: RailWorks_SmartRestoreRecommendations_RC13_6.csv.
+
+Safety rules:
+- RC13.6 does not change files automatically.
+- Existing RC13.2 Safe Restore overwrite protection remains unchanged.
+- Existing RC13.3 Preview, RC13.4 Audit Trail and RC13.5 Verification remain compatible.
+
+Build note:
+- Static XAML/XML and brace-balance checks were completed in the assistant sandbox.
+- Final Visual Studio build verification should be performed on the user machine because dotnet SDK is not available in the sandbox environment.

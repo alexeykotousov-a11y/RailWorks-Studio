@@ -1,0 +1,15 @@
+RailWorks Asset Inspector Pro
+RC13.9 — One-Click Restore Readiness Gate
+
+Base version: RC13.8 — Resolver Quality Dashboard
+
+Added:
+- Final RC13.9 readiness gate before One-Click Restore.
+- Gate checks for resolver data, quality score, blocked operations, ready operations, recommendations, verification health and RC13.8 readiness.
+- Operator decision text: Allowed / AllowedWithOperatorApproval / Blocked.
+- New UI tab: RC13.9 One-Click Gate.
+- CSV export: RailWorks_OneClickRestoreGate_RC13_9.csv.
+
+Safety policy:
+- One-Click Restore remains blocked when critical checks fail.
+- Restore execution engine remains safe: no overwrite, audit trail, verification and rollback preserved.

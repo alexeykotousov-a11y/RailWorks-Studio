@@ -1,0 +1,12 @@
+RailWorks Studio RC26.7 — Commercial Final UI Polish, Usability Safety & Release Readiness Pass
+
+Real source changes included:
+- Updated product shell title/version markers to RC26.7.
+- Added commercial command hints/tooltips for route selection, scan, cancel, recovery, reports and workspace inputs.
+- Added UI safety gating for the main Scan command: it is enabled only when a valid route path is present and no long-running workflow is active.
+- Added session-readiness text that reflects route/report/recovery readiness in the recovery workspace header.
+- Added tooltip timing defaults for WPF buttons and text inputs.
+- Kept the existing WPF .NET 8 architecture; no WinUI/UWP changes.
+
+Build note:
+- This package was prepared in a sandbox without dotnet SDK/MSBuild, so Visual Studio build was not executed here.

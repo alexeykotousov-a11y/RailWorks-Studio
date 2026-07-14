@@ -1,0 +1,3 @@
+RailWorks Studio RC22.1 — Scenario Information Center
+
+This release starts RC22 by adding a read-only scenario information workspace for the selected Train Simulator route.

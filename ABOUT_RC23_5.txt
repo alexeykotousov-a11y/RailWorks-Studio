@@ -1,0 +1,17 @@
+RailWorks Studio RC23.5 — Dependency Resolution Plan Engine
+
+Base: RC23.4 Dependency Path Explorer
+
+Added:
+- DependencyResolutionPlanService in RailWorksStudio.Core.Application.
+- Internal prioritized dependency resolution plan built from Dependency Graph, Impact Analysis, and Path Explorer results.
+- Provider-level and product-level resolution action summaries.
+- Priority scoring for missing Provider/Product/Blueprint/Rolling Stock/Track Rule/Loft/Scenery/Signal dependencies.
+- Safe auto-resolution candidate flag for future guided repair workflows.
+- MainViewModel integration with ObservableCollection outputs and KPI properties.
+
+Compatibility:
+- WPF classic only.
+- .NET 8 / Visual Studio 2022 compatible source layout.
+- No WinUI/UWP APIs.
+- No changes to RC21-RC22 scanning algorithms.

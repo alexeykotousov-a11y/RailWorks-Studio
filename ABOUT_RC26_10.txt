@@ -1,0 +1,11 @@
+RailWorks Studio RC26.10.1 — Commercial Final Freeze Empty Path Hotfix, Version Consistency & Release Candidate Lock
+
+This stage closes RC26 as a commercial release-candidate branch.
+Code changes in this build:
+- RC26.10.1 product/assembly/file version alignment.
+- Runtime final-freeze lock written to LocalAppData/RailWorksStudio/Release.
+- Release-readiness validation now checks version identity and freeze-lock writability.
+- Live footer status now shows final-freeze readiness instead of a plain static version label.
+- Startup cache manifest version advanced to RC26.10.1.
+
+Build note: generated in a sandbox without dotnet SDK/MSBuild; compile validation must be performed in Visual Studio 2022.

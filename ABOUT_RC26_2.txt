@@ -1,0 +1,15 @@
+RailWorks Studio RC26.2 — Commercial Startup, UI Responsiveness & Long Operation Stability
+
+Real source changes included:
+- Deferred non-critical startup initialization from MainWindow constructor to Loaded/Dispatcher background checkpoints.
+- Replaced repeated status-bar file counting during idle/busy timer ticks with cached route file count to avoid UI freezes on large routes.
+- Added responsive ObservableCollection population helper that yields every 250 items during large scan result binding.
+- Applied responsive batched collection updates to route scan, dependency graph, dependency workspace, AI recovery and install plan UI collections.
+- Added cancellation-aware file enumeration hooks in FileSystemSafety.
+- Added cancellation-aware BlueprintDependencyEngine and RouteAssetScannerReal overloads for long route scans.
+- Improved Cancel button feedback and status bar state during cancellation.
+- Updated commercial status version label to RC26.2.
+
+Build note:
+The project was not compiled in this sandbox because dotnet SDK/MSBuild is not installed here.
+XAML files were XML-parsed successfully; modified C# files were statically inspected for balanced structure.

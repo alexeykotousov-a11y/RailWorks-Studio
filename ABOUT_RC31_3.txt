@@ -1,0 +1,8 @@
+RailWorks Studio RC31.3 — Commercial Command Logic Completion
+
+This build completes the next commercial Ribbon layer:
+- file/project commands are no longer empty placeholders;
+- new/open/save/save-as/close/import/export are wired through RoutedUICommand;
+- contextual CanExecute rules prevent unsafe or meaningless commands;
+- Ribbon command audit now tracks 22 commercial commands;
+- workspace activation from RC31.2 remains unchanged and compatible.

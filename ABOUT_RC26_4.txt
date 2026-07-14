@@ -1,0 +1,14 @@
+RailWorks Studio RC26.4 — Commercial Scan Cancellation, Progress Accuracy & UI Safety
+
+This build continues the RC26 commercial release candidate track with real source-level changes focused on safer long-running route scans.
+
+Implemented changes:
+- Added ScanOperationProgress payload for UI-safe progress reporting.
+- Added progress-aware MainViewModel.Scan overload without breaking existing callers.
+- Added real scan stage reporting for index load, dependency reference build, missing asset scan, AI recovery, dependency graph, validation, and final publishing.
+- Reduced artificial progress timer drift while real operation progress is being reported.
+- Improved cancellation button state to avoid repeated cancellation clicks during safe shutdown.
+- Updated commercial status version to RC26.4.
+
+Build note:
+- Source changes are intended for WPF .NET 8 / Visual Studio 2022.

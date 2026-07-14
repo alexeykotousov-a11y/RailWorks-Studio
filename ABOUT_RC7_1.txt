@@ -1,0 +1,20 @@
+RailWorks Asset Inspector Pro - RC7.1 Smart Install Planner
+===========================================================
+
+Base: RC7.0.1 Dependency Explorer Hotfix
+
+Added:
+- SmartInstallPlannerService.
+- Provider/Product package grouping for missing assets.
+- Installed vs missing blueprint coverage calculation.
+- Priority engine: Critical / Required / Recommended / Optional.
+- Install Planner tab in the UI.
+- Package counters in the dashboard.
+- Export Plan button for InstallPlan.json.
+- Missing asset package now includes InstallPlan.json and an improved InstallPlan.txt.
+- CSV/HTML commercial reports now include Smart Install Plan data.
+
+Safety:
+- No copyrighted asset files are copied.
+- Packages and exports contain manifests/plans only.
+- Existing RC6.8 and RC7.0 features are preserved.

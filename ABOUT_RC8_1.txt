@@ -1,0 +1,22 @@
+RailWorks Asset Inspector Pro
+RC8.1 — Asset Intelligence Engine
+
+Base version:
+RC8.0.1 — UI Hotfix
+
+Added:
+- Asset Graph Engine: unified dependency node/edge model.
+- Reverse Dependency Engine 2.0: reverse reference map for blueprints.
+- Broken Chain Detector: missing dependency chains with severity.
+- Orphan Asset Detector: unused candidates in selected route context.
+- Package Integrity Checker: Provider/Product package health scoring.
+- Health/Intelligence Score 2.0.
+- Background-friendly Smart Cache usage through existing AssetDatabaseIndex.
+- Smart Search Index: searchable combined blueprint/broken/orphan index.
+- New RC8.1 UI tab: Asset Intelligence RC8.1.
+- JSON export for Asset Intelligence report.
+
+Compatibility:
+- Built on RC8.0.1 UI Hotfix.
+- Keeps RC7.x and RC8.0 modules intact.
+- No automatic destructive cleanup is performed.

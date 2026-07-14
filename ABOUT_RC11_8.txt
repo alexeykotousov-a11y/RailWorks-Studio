@@ -1,0 +1,13 @@
+RailWorks Asset Inspector Pro
+RC11.8 — Commercial Release Readiness Center
+
+Added:
+- Commercial Release Readiness Center.
+- Readiness Areas with Ready / Review / Blocked status.
+- Readiness Score and primary release action.
+- Release Milestones for RC11 closeout and RC12 handoff.
+- Release Package checklist.
+- JSON export: RailWorks_ReleaseReadiness_RC11_8.json.
+
+Purpose:
+RC11.8 consolidates the RC11 commercial recovery workspace into a release-readiness view before RC11 freeze and the next RC12 AI Recovery stage.

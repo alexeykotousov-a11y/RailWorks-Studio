@@ -1,0 +1,2 @@
+RC24.4 — Rolling Stock Replacement Engine
+Read-only rolling-stock replacement candidate layer for RailWorks Studio.

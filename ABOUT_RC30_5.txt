@@ -1,0 +1,4 @@
+RailWorks Studio RC30.5 — Final Release Readiness Integration
+
+This build integrates all RC30 release readiness audits into one final commercial release gate:
+Architecture, UI/Ribbon, Navigation/Workspace, Performance/Memory and Release Dashboard.

@@ -1,0 +1,19 @@
+RailWorks Asset Inspector Pro
+RC11.5 — Recovery Presets & User Profiles
+
+Base version:
+RC11.4 — Recovery Workflow Automation
+
+Added:
+- Recovery Presets & User Profiles service.
+- Safe Diagnostic, Guided Repair, Expert Recovery and Release Audit presets.
+- Default User, Power User and Support Engineer profiles.
+- automatic preset rules based on blocked/review/ready recovery state.
+- selected recommended preset and profile score.
+- new Presets & Profiles RC11.5 UI tab.
+- JSON export for RC11.5 presets and profiles.
+
+Safety:
+- blocked recovery automatically selects read-only Safe Diagnostic mode.
+- review state selects Guided Repair and keeps uncertain operations under user control.
+- write-oriented Expert Recovery is recommended only when gates are clean and ready items exist.

@@ -1,0 +1,15 @@
+RailWorks Asset Inspector Pro
+RC13.8 — Resolver Quality Dashboard
+
+Added:
+- Resolver Quality Dashboard for Intelligent Asset Resolver pipeline.
+- Overall quality score 0-100.
+- One-Click Restore readiness status.
+- Candidate coverage, Ready restore coverage, average confidence, manual review pressure and verification health metrics.
+- New RC13.8 Quality Dashboard tab.
+- CSV export: RailWorks_ResolverQualityDashboard_RC13_8.csv.
+
+Safety:
+- No overwrite logic changed.
+- Safe Restore RC13.2 remains operator-controlled.
+- RC13.8 is an analytical dashboard only; it does not copy or modify game files.

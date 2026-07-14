@@ -1,0 +1,23 @@
+RC23.1 — Dependency Graph Engine
+
+Base: RailWorksStudio_RC22_8_Scenario_Analysis_Commercial_Freeze
+
+Implemented:
+- Added DependencyGraphEngineService as a new WPF/.NET 8 compatible application service.
+- Added internal dependency graph model: DependencyGraphResult, DependencyGraphNode, DependencyGraphEdge.
+- Added node categories for Route, Scenarios, Providers, Products, Blueprint, Assets, Rolling Stock, Track Rules, Loft, Scenery and Signals.
+- Reused existing BlueprintDependencyEngine and scan/index results instead of changing RC21–RC22 scan algorithms.
+- Integrated graph construction into MainViewModel after the existing scan and reference-tree pass.
+- Added ViewModel-ready collections and metrics for future visualization:
+  DependencyGraphNodes, DependencyGraphEdges, DependencyGraphNodeCount, DependencyGraphEdgeCount,
+  DependencyGraphProviderCount, DependencyGraphProductCount, DependencyGraphScenarioCount,
+  DependencyGraphMissingNodeCount, DependencyGraphSummary.
+
+Compatibility notes:
+- No WinUI/UWP APIs used.
+- No modern WPF-only unsupported properties added.
+- No existing scanner algorithms were replaced.
+
+Build note:
+- Source-level integration was completed in the sandbox.
+- The sandbox environment does not include the .NET SDK/dotnet CLI, so final compilation must be checked in Visual Studio 2022 or a machine with .NET 8 SDK installed.

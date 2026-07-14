@@ -1,0 +1,14 @@
+RailWorks Studio / RailWorks Asset Inspector Pro
+RC12.8 — Intelligent Auto Recovery
+
+Added:
+- IntelligentAutoRecoveryEngineService.
+- Dry-run recovery execution planning.
+- Trusted-only guarded auto recovery classification.
+- Execution plans by package.
+- Dry-run steps with guard rails and audit messages.
+- Safety events for backup, review and blocked actions.
+- New AI Recovery Core tab: Intelligent Auto Recovery.
+
+Safety model:
+RC12.8 does not delete or overwrite files. It prepares guarded execution plans only for validation-trusted recommendations and keeps review/blocked items outside execution batches.

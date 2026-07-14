@@ -1,0 +1,10 @@
+RailWorks Studio RC31.2 — Workspace Functional Activation
+
+This release activates Ribbon-driven workspace navigation through the existing Workspace Manager.
+
+Highlights:
+- Library opens its own workspace instead of Database.
+- Reports opens a report workspace and no longer triggers automatic export from the Ribbon.
+- Settings opens a real workspace instead of only showing a modal message.
+- Workspace state/status/audit text is synchronized after navigation.
+- Existing scan/export/refresh/cancel command behavior is preserved.

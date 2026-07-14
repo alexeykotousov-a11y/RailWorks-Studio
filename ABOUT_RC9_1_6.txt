@@ -1,0 +1,14 @@
+RailWorks Asset Inspector Pro
+RC9.1.6 — Statistics Dashboard
+
+Added:
+- Statistics Dashboard tab.
+- Library-wide metrics: total files, total size, providers, packages, file-type distribution.
+- Largest packages table for capacity planning.
+- Duplicate, route usage and cleanup summary metrics.
+- Commercial Dashboard integration with statistics metrics.
+- JSON export now includes StatisticsItems and LargestPackages.
+
+Safety:
+- Preview/reporting only.
+- No automatic deletion or movement of RailWorks files.

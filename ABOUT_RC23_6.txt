@@ -1,0 +1,19 @@
+RC23.6 — Dependency Validation Gate
+
+Added a validation gate layer for Dependency Intelligence Platform.
+
+Highlights:
+- DependencyValidationGateService
+- Graph integrity gate
+- Missing dependency control gate
+- Critical blocker gate
+- Path coverage gate
+- Provider repair readiness gate
+- Commercial handoff readiness gate
+- Validation queue for post-repair scan checks
+
+Compatibility:
+- WPF .NET 8
+- Visual Studio 2022
+- No WinUI/UWP APIs
+- Does not modify RC21-RC22 scan algorithms

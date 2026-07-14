@@ -1,0 +1,16 @@
+RailWorks Studio RC23.4 — Dependency Path Explorer
+
+Base: RC23.3 — Dependency Impact Analysis Engine
+
+Added:
+- DependencyPathExplorerService for route/scenario-to-blueprint path tracing.
+- Blocked dependency path summaries for missing graph nodes.
+- Source coverage model for Route, Scenario, and RouteSection nodes.
+- Edge flow summaries for Contains, References, Requires, and Uses links.
+- MainViewModel collections and KPI properties prepared for WPF visualization.
+
+Compatibility:
+- WPF/.NET 8 compatible.
+- No WinUI/UWP APIs.
+- Existing RC21–RC22 scan algorithms are not changed.
+- RC23.1 graph engine, RC23.2 workspace, and RC23.3 impact analysis remain compatible.

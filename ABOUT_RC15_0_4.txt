@@ -1,0 +1,7 @@
+RC15.0.4 - Live AI Restore Engine Connection
+
+Features:
+- Live restore execution connector
+- Dashboard event flow
+- Asset processing status updates
+- Verification feedback pipeline

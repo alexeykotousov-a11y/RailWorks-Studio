@@ -1,0 +1,7 @@
+RailWorks Studio RC14.0.2
+AI Recovery Engine Connection Layer
+
+Added:
+- AIRecoveryIntegrationService
+- AIRecoveryAnalysisResult
+- Connection layer between missing assets and AI engine

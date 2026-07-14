@@ -1,0 +1,17 @@
+RailWorks Studio / RailWorks Asset Inspector Pro
+RC12.4 — Auto Recovery Recommendations
+
+Base: RC12.3 — Similar Asset Matching
+
+Added:
+- AutoRecoveryRecommendationEngineService.
+- Per-missing-asset recovery recommendation layer.
+- Blended confidence score from ranked candidates, pattern recognition and similar asset matching.
+- Guarded auto recovery / operator review / manual package search classification.
+- Package-level auto recovery action plans.
+- New AI Recovery Core tab: Auto Recovery Recommendations.
+- New counters in MainViewModel for safe/review auto recommendations.
+
+Compatibility:
+- Existing RC12.0-RC12.3 AI reports remain compatible.
+- Existing scanner, resolver fallback and install planner flow are preserved.

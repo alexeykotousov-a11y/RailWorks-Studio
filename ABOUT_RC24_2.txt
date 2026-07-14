@@ -1,0 +1,4 @@
+RC24.2 — Provider/Product Matching
+
+Adds ProviderProductMatchingEngineService for intelligent provider/product package matching based on RC24.1 Missing Asset Resolution data and the existing AssetDatabaseIndex.
+No RC21-RC23 scanning algorithms are changed.

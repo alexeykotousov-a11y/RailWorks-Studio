@@ -1,0 +1,14 @@
+RC9.1 Intelligent Asset Repository
+- Global Asset Catalog
+- Duplicate Asset Detector
+- Asset Usage Analyzer
+- Safe Cleanup Engine
+- Visual Library Browser
+- Fast Search Index
+- Asset Statistics
+Suggested classes:
+AssetCatalogService
+DuplicateDetector
+UsageAnalyzer
+SafeCleanupService
+LibraryBrowserViewModel

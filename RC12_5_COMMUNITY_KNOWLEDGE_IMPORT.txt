@@ -1,0 +1,5 @@
+RC12.5 Community Knowledge Import
+- KnowledgeEntry model
+- Import/Export JSON
+- Merge and duplicate detection
+- IKnowledgeProvider abstraction

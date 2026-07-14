@@ -1,0 +1,15 @@
+RailWorks Asset Inspector Pro
+Version: RC6.7 - Commercial Report Engine
+
+Base: RC6.6 Intelligent Missing Asset Resolver
+
+Added in RC6.7:
+- Commercial report engine for scan results.
+- CSV export for Missing Assets and Fix Suggestions.
+- Professional HTML export with summary cards and detailed tables.
+- Export buttons integrated into the existing Commercial UI.
+- Reports include Route path, Assets path, indexed blueprint count, providers, missing assets and resolver suggestions.
+
+Development rule:
+- Built from the latest RC6.6 ZIP only.
+- Existing scan, Assets index and resolver architecture preserved.

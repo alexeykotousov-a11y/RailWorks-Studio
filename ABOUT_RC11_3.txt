@@ -1,0 +1,19 @@
+RailWorks Asset Inspector Pro
+RC11.3 — Recovery Command Center
+
+Base version:
+RC11.2 — Commercial UX Polish & Recovery Overview
+
+What was added:
+- Recovery Command Center RC11.3
+- unified command status for the recovery workflow
+- command priority list with Ready / Review / Blocked states
+- priority queue for blockers, ready items and manual decisions
+- quick actions panel for commercial recovery workflow
+- command score and primary command message
+- JSON export for Command Center audit/support
+
+Implementation notes:
+- RC11.3 does not perform unsafe write operations.
+- It aggregates RC10 technical recovery data, RC11 workspace data, guided assistant data and UX overview data into one commercial control panel.
+- Automatic recovery remains protected by integrity, rollback and validation checks.

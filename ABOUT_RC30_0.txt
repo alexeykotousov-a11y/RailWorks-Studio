@@ -1,0 +1,26 @@
+RailWorks Studio RC30.0 — Release Readiness Audit / Architecture & Code Audit
+
+Base version:
+RailWorksStudio_RC29_6_1_Cross_Workspace_Integration_Hotfix
+
+Purpose:
+RC30.0 starts the final commercial release-readiness phase. This build does not replace existing working modules; it adds a safe architecture and code audit layer that can run inside the application and report release risks without breaking the current workflow.
+
+Implemented in this build:
+1. Added ArchitectureCodeAuditService.
+2. Added runtime checks for required RailWorksStudio assemblies.
+3. Added public contract duplicate-name audit across RailWorksStudio assemblies.
+4. Added commercial workspace registry audit.
+5. Added diagnostics infrastructure audit.
+6. Added service-layer shape and layer-separation audit.
+7. Integrated RC30.0 audit into the existing CommercialReleaseReadiness flow.
+8. Added automatic Markdown export for architecture audit results to AppData/RailWorksStudio/ReleaseReadiness/RC30_0_Architecture_Code_Audit.md.
+9. Added runtime diagnostics logging for RC30.0 Architecture Audit results.
+
+Expected behavior:
+- The project should continue to build exactly like RC29.6.1.
+- Existing UI, Ribbon, workspace switching, AI Center and Cross Workspace Integration remain untouched.
+- When release readiness validation runs, the new RC30.0 architecture audit also runs and records its result.
+
+Next recommended stage:
+RC30.1 — UI & Ribbon Release Readiness Audit.

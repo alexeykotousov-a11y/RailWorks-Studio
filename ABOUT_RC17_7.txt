@@ -1,0 +1,6 @@
+RailWorks Studio RC17.7 — Commercial Theme Foundation
+
+Commercial UI baseline theme pass.
+No business logic changes.
+No service layer changes.
+No model changes.

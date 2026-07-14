@@ -1,0 +1,15 @@
+RailWorks Asset Inspector Pro — RC7.4 Asset Conflict Detector
+
+Added:
+- AssetConflictDetectorService.
+- Detection of empty and suspiciously small Blueprint files.
+- Detection of invalid XML candidates.
+- Detection of multiple definitions for the same Blueprint identity.
+- Detection of duplicate Blueprint content across products/providers.
+- Detection of same Blueprint names across products.
+- Detection of same Product folder names across Providers.
+- New Conflict Detector tab in the UI.
+- Detect Conflicts and Export Conflicts buttons.
+- JSON/CSV conflict report export.
+
+Base version: RC7.3.1 Installer Hotfix.

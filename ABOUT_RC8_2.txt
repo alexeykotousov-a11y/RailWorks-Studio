@@ -1,0 +1,16 @@
+RailWorks Asset Inspector Pro — RC8.2 One Click Auto Repair AI
+
+Base: RC8.1 Asset Intelligence Engine.
+
+Added:
+- One Click Auto Repair AI decision engine.
+- Safe repair action plan from Missing Assets, Repair Engine, Conflict Detector and Asset Intelligence.
+- Package-level repair aggregation and priority scoring.
+- Backup-aware restore recommendations.
+- Manual risk review panel.
+- Auto Repair AI dashboard and report export to JSON/CSV.
+
+Safety:
+- RC8.2 builds a repair decision plan only.
+- It does not delete, overwrite or modify Train Simulator files automatically.
+- Any future apply action must remain explicit and backup-aware.

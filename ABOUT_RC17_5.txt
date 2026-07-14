@@ -1,0 +1,5 @@
+RailWorks Studio RC17.5 — Navigation, Toolbar & Workflow Polish
+
+This build continues the RC17 commercial UI polish series.
+Scope: visual workflow/navigation refinement only.
+Business logic, services and scanning algorithms were not changed.

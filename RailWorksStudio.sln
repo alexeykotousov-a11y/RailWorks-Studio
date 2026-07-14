@@ -1,0 +1,33 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.7.11925.98 stable
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RailWorksStudio.App", "src\RailWorksStudio.App\RailWorksStudio.App.csproj", "{3F43B655-2B8C-4E84-9F41-33C4767B65E1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RailWorksStudio.Core.Application", "src\RailWorksStudio.Core.Application\RailWorksStudio.Core.Application.csproj", "{11840C59-6A93-4D71-9F0F-43B91F0B6F18}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RailWorksStudio.Core.Domain", "src\RailWorksStudio.Core.Domain\RailWorksStudio.Core.Domain.csproj", "{81D84C39-6E2F-4E15-A283-5A8217B6A58B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3F43B655-2B8C-4E84-9F41-33C4767B65E1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F43B655-2B8C-4E84-9F41-33C4767B65E1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F43B655-2B8C-4E84-9F41-33C4767B65E1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F43B655-2B8C-4E84-9F41-33C4767B65E1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{11840C59-6A93-4D71-9F0F-43B91F0B6F18}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{11840C59-6A93-4D71-9F0F-43B91F0B6F18}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{11840C59-6A93-4D71-9F0F-43B91F0B6F18}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{11840C59-6A93-4D71-9F0F-43B91F0B6F18}.Release|Any CPU.Build.0 = Release|Any CPU
+		{81D84C39-6E2F-4E15-A283-5A8217B6A58B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{81D84C39-6E2F-4E15-A283-5A8217B6A58B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{81D84C39-6E2F-4E15-A283-5A8217B6A58B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{81D84C39-6E2F-4E15-A283-5A8217B6A58B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

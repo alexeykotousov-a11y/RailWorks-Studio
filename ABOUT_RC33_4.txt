@@ -1,0 +1,5 @@
+RailWorks Studio RC33.4 — Commercial Diagnostics Center
+
+This build adds a commercial diagnostics center foundation for the final release-candidate cycle.
+It introduces a safe read-only diagnostics service for runtime memory, workspace readiness,
+long-operation state, logging availability and release-readiness confirmation.

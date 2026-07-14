@@ -1,0 +1,4 @@
+RailWorks Studio RC22.3 — Scenario Health Summary
+
+Adds a read-only scenario health summary layer to the RC22 Scenario Analysis workspace.
+This stage does not modify scenario files and does not change route scanning algorithms.

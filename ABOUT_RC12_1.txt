@@ -1,0 +1,14 @@
+RailWorks Asset Inspector Pro
+RC12.1 — AI Knowledge Core
+
+Base: RC12.0.1 AI Asset Recovery Core Hotfix
+
+Added:
+- Knowledge records generated from missing asset fingerprints.
+- RecoveryKey based grouping for provider/product/semantic type patterns.
+- Learned origin / candidate learned / manual training statuses.
+- Commercial value classification for recurring recovery patterns.
+- Knowledge Core tab in AI Recovery Core workspace.
+
+Purpose:
+RC12.1 turns the AI Recovery Core from one-time candidate matching into a reusable local knowledge model. The program now explains which missing asset patterns can become trusted recovery rules after user review.

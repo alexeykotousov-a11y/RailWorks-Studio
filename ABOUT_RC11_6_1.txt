@@ -1,0 +1,9 @@
+RailWorks Asset Inspector Pro
+RC11.6.1 — Client Report Export Hotfix
+
+Fixed:
+- Added missing UpdateClientReportTexts() method in MainWindow.xaml.cs.
+- Connected RC11.6 report status, score, counters, summary and primary action to UI text blocks.
+- Corrected primary action binding to RecoveryClientReport.PrimaryReportAction.
+
+This hotfix must be applied before continuing to RC11.7.

@@ -1,0 +1,4 @@
+RailWorks Studio RC21.5 — Route Analysis Workspace Polish
+
+This stage polishes the existing RC21 route analysis workspace without adding a new functional module.
+It improves visual hierarchy, layout consistency, dashboard readability and workspace integration for the already-created route information, structure, health and content intelligence panels.

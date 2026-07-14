@@ -1,0 +1,4 @@
+RailWorks Studio RC25.9 — Recommendation Feedback
+
+Adds a safe feedback capture layer for AI recovery recommendations.
+The feature stores operator accept/reject/apply/ignore decisions, calculates feedback-adjusted recommendation scores and exposes feedback KPIs to the Knowledge Base ViewModel.
